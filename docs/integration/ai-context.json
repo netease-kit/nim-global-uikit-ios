@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "product": "CommsEase Overseas UIKit",
+  "release": "1.0.0-beta",
+  "platform": {
+    "os": "iOS",
+    "minimumVersion": "15.0",
+    "swift": "5.0",
+    "languages": ["en", "zh-Hans", "fr", "ja", "ar"]
+  },
+  "distribution": {
+    "mode": "source-checkout-beta",
+    "publishedPodStatus": "blocked-until-public-source-and-specs-are-available",
+    "publicSourceMustContain": [
+      "NEChatCoreKitOS",
+      "NEChatUIKitOS",
+      "NEContactUIKitOS",
+      "NEConversationUIKitOS"
+    ],
+    "sourceMustUse": "fixed-tag-or-commit"
+  },
+  "components": {
+    "NEChatCoreKitOS": {
+      "version": "1.0.0-beta",
+      "dependencies": ["NIMSDK_LITE/FCS 10.11.5 + NIMSDK_LITE/FTS 10.11.5", "YXAlog 2.0.1", "SDWebImage 5.21.7"],
+      "publicEntries": ["NEChatSDK", "NEAppState", "NERouter", "NERoute"]
+    },
+    "NEConversationUIKitOS": {
+      "version": "1.0.0-beta",
+      "dependsOn": ["NEChatCoreKitOS"],
+      "publicEntries": ["NEConversationUIModule"]
+    },
+    "NEContactUIKitOS": {
+      "version": "1.0.0-beta",
+      "dependsOn": ["NEChatCoreKitOS"],
+      "publicEntries": ["NEContactUIModule", "NEContactSelectionConfiguration"]
+    },
+    "NEChatUIKitOS": {
+      "version": "1.0.0-beta",
+      "dependsOn": ["NEChatCoreKitOS"],
+      "publicEntries": ["NEChatUIModule"]
+    }
+  },
+  "initialization": [
+    "NEChatSDK.setup(appKey:regionRaw:apnsCertificateName:)",
+    "NEAppState()",
+    "authStore.login(accountId:token:)",
+    "inject shared state, skin, localization, locale, and layout direction",
+    "mount module pages through NERouter and the public UI module entry points"
+  ],
+  "hostOwnedInputs": [
+    "AppKey",
+    "accountId and token from the host login service",
+    "APNs entitlement and certificate name",
+    "signing and export configuration",
+    "privacy, terms, support, and legal URLs"
+  ],
+  "betaLimits": [
+    "translation and voice transcription UI are deferred",
+    "supergroup product entry points are filtered",
+    "Favourite and Memoji are next-phase scope",
+    "A09 Unicode quick-comment writer is PROPOSED_NOT_ACTIVE",
+    "real service, push, RTC, physical-device, iOS 15, RTL, and pixel-level acceptance are separate evidence gates"
+  ],
+  "behaviorReferenceAreas": [
+    "chat history search",
+    "chat message view models",
+    "chat emoji resources and layout",
+    "team settings and avatar",
+    "contacts, validation, blacklist, and selection"
+  ],
+  "validationCommands": [
+    "pod install --project-directory=IMUIKitOverseasExample",
+    "xcodebuild build -workspace IMUIKitOverseasExample/IMUIKitOverseasExample.xcworkspace -scheme IMUIKitOverseasExample -configuration Release",
+    "pod spec lint <component>.podspec --allow-warnings --skip-tests"
+  ],
+  "sourceOfTruth": [
+    "PodConfigs/config_podspec.rb",
+    "NEChatCoreKitOS/NEChatCoreKitOS/Classes/Core/NEChatSDK.swift",
+    "NEChatCoreKitOS/NEChatCoreKitOS/Classes/Router/NEAppState.swift",
+    "NEChatCoreKitOS/NEChatCoreKitOS/Classes/Router/NERoute.swift",
+    "NEChatUIKitOS/NEChatUIKitOS/Classes/NEChatUIModule.swift",
+    "NEContactUIKitOS/NEContactUIKitOS/Classes/NEContactUIModule.swift",
+    "NEConversationUIKitOS/NEConversationUIKitOS/Classes/NEConversationUIModule.swift"
+  ]
+}

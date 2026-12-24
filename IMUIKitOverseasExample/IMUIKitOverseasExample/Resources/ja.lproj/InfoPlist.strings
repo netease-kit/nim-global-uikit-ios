@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "写真を撮ってチャットで送信";
+"NSMicrophoneUsageDescription" = "ボイスメッセージを録音";
+"NSPhotoLibraryUsageDescription" = "写真を選択してチャットで送信";
+"NSPhotoLibraryAddUsageDescription" = "チャットの写真や動画をフォトライブラリに保存します";

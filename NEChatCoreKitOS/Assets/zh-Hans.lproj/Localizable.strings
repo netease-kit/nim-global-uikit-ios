@@ -1,0 +1,647 @@
+"skin_default" = "默认";
+"skin_warm_sand" = "暖沙";
+"dark_mode" = "暗色模式";
+"theme" = "皮肤";
+"language" = "语言";
+"time_today" = "今天";
+"time_yesterday" = "昨天";
+"common_ok" = "确定";
+"common_cancel" = "取消";
+"common_save" = "保存";
+"common_delete" = "删除";
+"dark_overrides_theme" = "暗色模式将覆盖皮肤配色";
+"tab_chat" = "消息";
+"tab_contacts" = "通讯录";
+"tab_settings" = "设置";
+"conversation_empty_title" = "还没有消息";
+"conversation_empty_message" = "开始一段会话后，它会出现在这里。";
+"settings_account" = "账号与安全";
+"settings_privacy" = "隐私与安全";
+"settings_notifications" = "通知";
+"settings_chat" = "聊天设置";
+"settings_storage" = "存储";
+"settings_help" = "帮助与支持";
+"settings_about" = "关于 CommsEase";
+"settings_logout" = "退出登录";
+"settings_sign_out" = "退出";
+"profile_view" = "查看个人资料";
+"msg_image" = "[图片]";
+"msg_voice" = "[语音]";
+"msg_video" = "[视频]";
+"msg_file" = "[文件]";
+"msg_call" = "[通话]";
+"msg_notification" = "[通知]";
+"msg_tip" = "[提示]";
+"msg_custom" = "[自定义消息]";
+"msg_location" = "[位置]";
+"msg_revoked" = "消息已撤回";
+"msg_revoked_self" = "你撤回了一条消息";
+"msg_revoked_other" = "一条消息已被撤回";
+"network_error" = "当前网络不可用，请检查你的网络设置。";
+"contacts_new" = "新的朋友";
+"contacts_groups" = "我的群组";
+"contacts_blacklist" = "黑名单";
+"contacts_create_group" = "新建群组";
+"search_message" = "搜索消息";
+"conversation_new" = "新建";
+"new_chat" = "新建会话";
+"new_group" = "新建群聊";
+"new_discussion" = "新建讨论组";
+"add_contact" = "添加好友";
+"find_group" = "查找群组";
+"settings_account_sub" = "手机、邮箱、密码";
+"settings_privacy_sub" = "谁能找到我、黑名单";
+"settings_notifications_sub" = "消息提醒、声音、角标";
+"settings_chat_sub" = "壁纸、字体、自动下载";
+"settings_storage_sub" = "缓存、媒体";
+"settings_help_sub" = "常见问题、联系我们";
+"settings_about_sub" = "版本 1.0.0-beta";
+"settings_collection" = "我的收藏";
+"settings_collection_sub" = "收藏的消息";
+"settings_logout_confirm" = "确定要退出登录吗？";
+"friend_message" = "消息";
+"friend_video" = "视频";
+"friend_audio" = "语音";
+"friend_search" = "搜索";
+"chat_message_placeholder" = "消息";
+"chat_online" = "在线";
+"chat_offline" = "离线";
+"appearance" = "外观";
+"friend_info" = "联系人信息";
+"friend_remark" = "设置备注";
+"friend_edit_remark" = "编辑备注";
+"friend_delete" = "删除好友";
+"friend_add" = "添加好友";
+"friend_block_name" = "拉黑 %@";
+"friend_request_sent" = "好友申请已发送";
+"friend_request_failed" = "发送申请失败";
+"friend_deleted" = "已删除好友";
+"friend_blocked" = "已拉黑";
+"friend_remark_saved" = "备注已保存";
+"friend_remark_failed" = "备注保存失败";
+"contact_accept" = "接受";
+"common_add" = "添加";
+"contact_add_to_blacklist" = "加入黑名单";
+"common_clear" = "清空";
+"contact_tab_friends" = "好友";
+"contact_tab_groups" = "群组";
+"common_load_more" = "加载更多";
+"contact_reject" = "拒绝";
+"common_search" = "搜索";
+"contact_unblock" = "解除拉黑";
+"team_add_admins" = "添加管理员";
+"team_admins" = "管理员";
+"team_chat_history" = "聊天记录";
+"team_choose_photo" = "从相册选择";
+"team_dismiss" = "解散群";
+"team_edit_profile" = "编辑资料";
+"team_info" = "群信息";
+"team_management" = "群管理";
+"team_settings" = "群设置";
+"team_announcement" = "群公告";
+"team_avatar" = "群头像";
+"team_description" = "群介绍";
+"team_name" = "群名称";
+"team_edit_name" = "编辑群名称";
+"team_edit_description" = "编辑群介绍";
+"team_edit_nickname" = "编辑群昵称";
+"team_profile" = "群资料";
+"team_invite" = "邀请成员";
+"team_leave" = "退出群组";
+"team_make_admin" = "设为管理员";
+"team_members" = "成员";
+"team_my_nickname" = "我的群昵称";
+"team_pinned" = "标记消息";
+"team_remove_admin" = "移除管理员";
+"team_remove_member" = "移出群组";
+"settings_cache" = "缓存";
+"settings_clear_cache" = "清理缓存";
+"account_id" = "账号 ID";
+"no_results" = "无结果";
+"add_friend_check_id" = "请检查账号 ID 后重试。";
+"verification_title" = "验证消息";
+"verification_empty_title" = "暂无新的联系人";
+"verification_empty_message" = "好友申请会显示在这里。";
+"group_verification_empty_title" = "暂无群申请";
+"group_verification_empty_message" = "入群申请会显示在这里。";
+"blacklist_empty_title" = "黑名单为空";
+"blacklist_empty_message" = "被拉黑的联系人会显示在这里。";
+"clear_verification" = "清空验证消息";
+"clear_verification_hint" = "仅清空本机列表。";
+"status_pending" = "待处理";
+"status_accepted" = "已同意";
+"status_rejected" = "已拒绝";
+"status_expired" = "已过期";
+"team_members_count" = "%d 名成员";
+"team_mute_all" = "全员禁言";
+"role_admin" = "管理员";
+"role_member" = "成员";
+"role_owner" = "群主";
+"team_admins_empty" = "管理员会显示在这里。";
+"team_no_admins" = "暂无管理员";
+"team_no_groups" = "暂无群组";
+"common_no_permission" = "无权限";
+"common_copied" = "已复制";
+"team_remove_failed" = "移除成员失败";
+"team_role_failed" = "更新角色失败";
+"team_search_placeholder" = "群 ID 或群名称";
+"team_search_hint" = "按群 ID 或群名称搜索。";
+"team_search_admins" = "搜索管理员";
+"team_search_members" = "搜索成员";
+"team_members_title" = "%d 名成员";
+"team_admins_title" = "%d 名管理员";
+"team_id_format" = "群 ID：%@";
+"team_join" = "加入";
+"team_join_invitee_accept" = "需要被邀请人同意";
+"team_join_need_approval" = "入群需要审批";
+"team_permissions" = "权限";
+"team_perm_any_at" = "所有人可 @所有人";
+"team_perm_any_edit" = "所有人可编辑群资料";
+"team_perm_any_invite" = "所有人可邀请";
+"team_perm_any_pin" = "所有人可标记消息";
+"team_pin_top" = "置顶聊天";
+"team_remove_member_title" = "移除成员";
+"team_remove_member_confirm" = "确定将该成员移出群组？";
+"team_remove_member_hint" = "该成员将变为普通成员。";
+"team_leave_hint" = "你将不再收到该群消息。";
+"common_remove" = "移除";
+"team_leave_action" = "退出";
+"settings_mute_notifications" = "消息免打扰";
+"common_confirm" = "确认";
+"common_contacts" = "联系人";
+"forward_to" = "转发到";
+"recent" = "最近";
+"search_contacts_groups" = "搜索联系人和群组";
+"find_contacts_hint" = "按名称或 ID 查找联系人和群组。";
+"select_contact" = "选择联系人";
+"common_select" = "选择";
+"select_target" = "目标";
+"selected_count" = "已选 %d";
+"try_different_keyword" = "换个关键词试试。";
+"collection_empty_title" = "暂无收藏";
+"collection_empty_message" = "长按消息并选择收藏。";
+"pinned_empty_title" = "暂无标记消息";
+"pinned_empty_message" = "长按消息并选择标记。";
+"allow_notifications" = "允许通知";
+"show_preview" = "显示预览";
+"notify_sound" = "声音";
+"notify_vibration" = "震动";
+"privacy_policy" = "隐私政策";
+"terms_of_service" = "服务条款";
+"cache_cleared" = "缓存已清理";
+"history_cleared" = "聊天记录已清空";
+"cannot_be_undone" = "此操作不可撤销。";
+"login_account_signin" = "账号登录";
+"login_terms" = "继续即表示你同意服务条款和隐私政策";
+"login_create_account" = "创建账号";
+"login_email_signin" = "邮箱登录";
+"login_email" = "邮箱";
+"login_forgot_password" = "忘记密码？";
+"login_password" = "密码";
+"login_remember_email" = "记住邮箱";
+"login_tagline" = "为每个人提供安全消息";
+"login_signin" = "登录";
+"login_signing_in" = "登录中…";
+"login_token" = "令牌";
+"login_six_code" = "6 位验证码";
+"login_account_created" = "账号已创建，请登录。";
+"login_confirm_password" = "确认密码";
+"login_done" = "完成";
+"login_password_reset" = "密码已重置，请登录。";
+"login_reset_password" = "重置密码";
+"login_send_code" = "发送验证码";
+"login_submitting" = "提交中…";
+"login_verification_code" = "验证码";
+"login_countdown" = "%d 秒";
+"team_invite_action" = "邀请";
+"team_add_members" = "添加成员";
+"mark_unread" = "标记未读";
+"search_contacts" = "搜索联系人";
+"contacts_group" = "群聊";
+"chat_sent_message" = "发送消息";
+"chat_select_messages" = "选择消息";
+"chat_pinned" = "标记消息";
+"chat_more_actions" = "更多操作";
+"action_reply" = "回复";
+"action_forward" = "转发";
+"action_copy" = "复制";
+"action_delete" = "删除";
+"action_unsend" = "撤回";
+"action_resend" = "重发";
+"action_voice_to_text" = "语音转文字";
+"action_pin" = "标记";
+"action_unpin" = "取消标记";
+"action_collect" = "收藏";
+"action_react" = "回应";
+"action_translate" = "翻译";
+"action_hide_translation" = "隐藏翻译";
+"swipe_pin" = "标记";
+"swipe_unpin" = "取消标记";
+"swipe_mute" = "免打扰";
+"swipe_unmute" = "取消免打扰";
+"friend_shared_content" = "共享内容";
+"friend_media" = "媒体";
+"friend_documents" = "文档";
+"friend_files" = "文件";
+"friend_links" = "链接";
+"friend_group_common" = "共同群组";
+"friend_media_summary" = "0 张照片 · 0 个视频";
+"friend_documents_summary" = "0 个文件";
+"friend_links_summary" = "0 条链接";
+"friend_customise" = "自定义聊天";
+"friend_customise_detail" = "壁纸 · 聊天颜色";
+"friend_customise_hint" = "聊天自定义暂未开放。";
+"friend_shared_empty" = "暂无共享内容。";
+"chat_emoji_all" = "全部表情";
+"chat_more_shoot" = "拍摄";
+"chat_more_photos" = "相册";
+"chat_more_file" = "文件";
+"chat_more_call" = "语音通话";
+"chat_more_video_call" = "视频通话";
+"chat_more_record" = "录音";
+"chat_recording_hint" = "录音中…";
+"chat_read" = "已读";
+"chat_delivered" = "已送达";
+"chat_sending" = "发送中";
+"friend_media_summary_format" = "%d 张照片 · %d 个视频";
+"friend_documents_summary_format" = "%d 个文件";
+"friend_links_summary_format" = "%d 条链接";
+"chat_history" = "聊天记录";
+"chat_merged_preview" = "合并转发的消息";
+"chat_merged_hint" = "点击查看";
+"chat_expand_count" = "展开 %d";
+"chat_collapse_images" = "收起";
+"chat_view_all" = "查看全部";
+"read_receipts" = "已读回执";
+"read_members" = "已读（%d）";
+"unread_members" = "未读（%d）";
+"team_member_count_one" = "1 位成员";
+"friend_media_summary_one_video" = "%d 张照片 · 1 个视频";
+"team_mark" = "标记";
+
+"team_history" = "历史记录";
+
+"team_notifications" = "消息通知";
+
+"team_pin_chat" = "置顶聊天";
+
+"team_leave_group" = "退出群组";
+"team_add" = "添加";
+"team_my_setting" = "我的设置";
+
+"team_permission" = "权限";
+
+"team_invite_permission" = "邀请他人";
+"team_edit_permission" = "修改群资料";
+"team_require_consent" = "需要被邀请人同意？";
+
+"team_everyone" = "所有人";
+
+"team_owner" = "群主";
+
+"team_disband_group" = "解散群组";
+"common_failed" = "操作失败";
+"team_group_mute" = "群禁言";
+"team_nick_unsupported" = "仅高级群支持群昵称";
+"common_done" = "完成";
+"invite_new_members" = "邀请新成员";
+"change_background" = "更换背景";
+"sys_invite" = "%@ 邀请 %@ 加入群聊";
+"sys_kick" = "%@ 将 %@ 移出群聊";
+"sys_leave" = "%@ 退出了群聊";
+"sys_dismiss" = "%@ 解散了群聊";
+"sys_update" = "群资料已更新";
+"sys_join" = "%@ 加入了群聊";
+"sys_apply" = "%@ 的入群申请已通过";
+"sys_transfer" = "%@ 将群主转让给 %@";
+"sys_add_manager" = "%@ 被添加为管理员";
+"sys_remove_manager" = "%@ 被移除管理员";
+"sys_invite_accept" = "%@ 接受了邀请";
+"sys_mute" = "%@ 被禁言";
+"sys_unmute" = "%@ 被解除禁言";
+"sys_unknown" = "系统消息";
+"common_copy" = "复制";
+"settings_dnd" = "免打扰";
+"settings_dnd_hint" = "开启后暂停消息推送，应用内未读角标仍会更新。";
+"settings_open_system_notifications" = "打开系统通知设置";
+"settings_system_notifications_denied" = "系统设置中已关闭通知权限。";
+"settings_clear_history" = "清空聊天记录";
+"settings_clear_history_hint" = "仅清理本地聊天记录，云端记录可在同步后恢复。";
+"settings_account_id" = "账号 ID";
+"settings_change_password" = "修改密码";
+"settings_change_password_hint" = "验证码将发送到已注册邮箱。";
+"settings_read_receipts" = "已读回执";
+"settings_online_status" = "显示在线状态";
+"settings_privacy_hint" = "关闭已读回执后，不会向对方发送已读状态。";
+"settings_auto_translate" = "自动翻译";
+"settings_translation_target" = "翻译目标语言";
+"settings_translation_hint" = "翻译能力由 NIM 文本翻译提供。";
+"settings_font_size" = "字体大小";
+"settings_auto_download" = "自动下载媒体";
+"settings_chat_background" = "聊天背景";
+"settings_reset_chat_background" = "重置聊天背景";
+"settings_chat_background_hint" = "应用于未单独设置背景的会话。";
+"settings_help_faq" = "常见问题";
+"settings_help_faq_account" = "账号";
+"settings_help_faq_message" = "消息";
+"settings_help_faq_team" = "群组";
+"settings_help_contact" = "联系我们";
+"settings_help_docs" = "开发者文档";
+"settings_help_email" = "邮件支持";
+"settings_help_faq_account_q1" = "如何登录？";
+"settings_help_faq_account_a1" = "在欢迎页使用邮箱+密码，或账号 ID + IM Token 登录。";
+"settings_help_faq_account_q2" = "如何重置密码？";
+"settings_help_faq_account_a2" = "进入账号与安全 > 修改密码，按邮箱验证流程操作。";
+"settings_help_faq_message_q1" = "消息发送失败怎么办？";
+"settings_help_faq_message_a1" = "检查网络后，点击红色感叹号重新发送。";
+"settings_help_faq_message_q2" = "标记和收藏的消息在哪里？";
+"settings_help_faq_message_a2" = "聊天菜单中的标记消息，或设置 > 收藏。";
+"settings_help_faq_team_q1" = "如何邀请成员？";
+"settings_help_faq_team_a1" = "进入群资料，点击添加并选择联系人。";
+"settings_help_faq_team_q2" = "为什么不能编辑群资料？";
+"settings_help_faq_team_a2" = "只有群主或具备权限的管理员可以编辑群资料。";
+"chat_translation_prefix" = "译文：";
+"chat_read_count" = "%d 人已读";
+"chat_more_video" = "视频";
+"chat_more_video_record" = "录制视频";
+"profile_account_id" = "账号 ID";
+"profile_gender" = "性别";
+"profile_male" = "男";
+"profile_female" = "女";
+"profile_birthday" = "生日";
+"profile_mobile" = "手机号";
+"profile_email" = "邮箱";
+"profile_signature" = "个性签名";
+"friend_block_hint" = "拉黑后对方将无法给你发送消息。";
+"friend_delete_hint" = "删除后将从通讯录中移除该好友。";
+"friend_shared_empty_hint" = "该聊天中共享的内容会显示在这里。";
+"add_friend_not_found" = "未找到该账号。";
+"add_friend_self" = "这是你自己的账号。";
+"team_disband_hint" = "解散后所有成员将被移出，且无法恢复。";
+"create_group_members_hint" = "将邀请 %d 位成员。";
+"chat_typing" = "正在输入…";
+"chat_selected_count" = "已选 %d 条";
+"chat_merge_forward" = "合并转发";
+"chat_mention" = "选择提醒的人";
+"chat_downloading" = "正在下载…";
+"chat_forwarded" = "已转发";
+"chat_forward_failed" = "转发失败";
+"chat_pinned_toast" = "已标记";
+"chat_collected" = "已收藏";
+"chat_reacted" = "已回应";
+"chat_audio_failed" = "语音下载失败";
+"chat_voice_failed" = "语音转文字失败";
+"chat_download_failed" = "下载失败";
+"chat_record_too_short" = "录音时间太短";
+"node_title" = "服务器节点";
+"node_auto" = "自动";
+"node_cn" = "中国大陆";
+"node_sg" = "新加坡";
+"node_hint" = "节点配置将在重启 App 后生效。";
+"private_title" = "私有化配置";
+"private_appkey" = "AppKey";
+"private_baseurl" = "账号服务地址";
+"private_hint" = "留空时使用内置海外配置。";
+"restart_required" = "需要重启";
+"restart_required_hint" = "请关闭并重新启动 App 以应用新配置。";
+"common_apply" = "应用";
+"common_reset" = "重置";
+"push_title" = "推送配置";
+"push_status" = "通知权限";
+"push_enable" = "开启通知";
+"push_open_settings" = "打开系统设置";
+"push_hint" = "推送送达还依赖 NIM 控制台的证书配置。";
+"push_token" = "APNs 设备 Token";
+"push_granted" = "已授权";
+"push_denied" = "已拒绝";
+"push_not_granted" = "未请求";
+"friend_block" = "拉黑";
+"team_member_limit" = "最多选择 %d 人";
+"avatar_text_placeholder" = "输入头像文字";
+"avatar_select_icon" = "选择图标";
+"team_apply_join" = "申请入群";
+"team_apply_join_hint" = "你还不是该群成员，是否发送入群申请？";
+"team_apply_sent" = "入群申请已发送";
+"team_apply_failed" = "入群申请发送失败";
+"settings_translation_follow" = "跟随应用语言";
+"common_close" = "关闭";
+"action_forward_translation" = "转发译文";
+"common_back" = "返回";
+"team_intro_more" = "更多";
+"team_intro_less" = "收起";
+"team_unavailable" = "该群已失效或你已不在群中。";
+
+// Call record states used by this module.
+"chat_call_complete" = "通话结束";
+"chat_call_canceled" = "已取消";
+"chat_call_rejected" = "已拒绝";
+"chat_call_timeout" = "未接听";
+"chat_call_busy" = "对方忙";
+
+"common_retry" = "重试";
+
+"chat_send" = "发送";
+
+"chat_input_more" = "更多";
+"chat_reply_unavailable" = "原消息不可用";
+"let_us_chat" = "我已经同意了你的申请，现在开始聊天吧~";
+"contact_greeting_failed" = "已同意好友申请，但打招呼消息发送失败。";
+"team_members_load_failed" = "无法加载群成员，请重试。";
+
+"chat_hold_to_talk" = "按住说话";
+
+"chat_release_to_send" = "松开发送 · 上滑取消";
+
+"chat_release_to_cancel" = "松开取消";
+
+"chat_group_muted" = "已禁言";
+
+"contacts_empty_title" = "还没有联系人";
+
+"contacts_empty_message" = "添加联系人，开始聊天。";
+
+"recent_forward" = "最近转发";
+
+"chat_replying_to" = "回复 %@";
+"chat_unread" = "未读";
+
+// Contact settings and conversation shortcuts.
+"friend_unblock_name" = "解除拉黑 %@";
+"friend_unblock_hint" = "解除后，对方将可以再次给你发送消息。";
+"friend_unblocked" = "已解除拉黑";
+"contacts_verification" = "验证消息";
+"join_group" = "加入群聊";
+
+"team_created_notice" = "你创建了群聊。";
+"team_invite_partial_failed" = "群聊已创建，%d 位联系人邀请失败，请通过“添加”重试。";
+"team_create_failed_code" = "创建群聊失败（错误码 %d），请重试。";
+"team_created_local_notice_failed" = "群聊已创建。如暂未显示，请从群组列表重新打开。";
+
+"you_were_mentioned" = "有人@我";
+
+"chat_mention_jump" = "定位到@我的消息";
+
+"chat_mention_all" = "所有人";
+
+"chat_mention_all_candidate" = "所有人";
+
+"avatar_take_photo" = "拍照";
+"avatar_choose_album" = "相册";
+"team_avatar_prepare_failed" = "无法生成群头像，请选择其他图片后重试。";
+"team_avatar_upload_failed" = "群头像上传失败，已保留当前设置，请重试。";
+
+"chat_reedit" = "重新编辑";
+
+"chat_reedit_expired" = "此消息已超过可重新编辑的时间";
+
+"chat_revoke_expired" = "此消息已超过可撤回的时间";
+
+"chat_revoke_confirm" = "确定撤回这条消息？";
+"chat_message_delete_confirm" = "确认要删除该消息吗？";
+
+"list_load_failed_message" = "列表加载失败，请重试。";
+"forward_messages_count" = "%d 条消息";
+"forward_comment_placeholder" = "写点什么";
+"forward_retry_remaining" = "部分内容未能发送，点击“发送”重试。";
+"global_search_discussions" = "讨论组";
+"global_search_advanced_groups" = "高级群";
+"chat_history_empty" = "暂无聊天记录";
+"chat_search_empty" = "搜索消息";
+"ym" = "yyyy年MM月";
+"team_groups_load_failed" = "群组加载失败，请重试。";
+"team_avatar_preview_title" = "头像";
+"team_avatar_change" = "修改头像";
+"action_reedit" = "重新编辑";
+"personal_profile" = "个人资料";
+"profile_nickname" = "昵称";
+"profile_avatar" = "头像";
+"profile_unknown" = "未知";
+"profile_not_set" = "未设置";
+"profile_invalid_email" = "请输入有效的邮箱地址。";
+"profile_field_limit" = "输入内容超出字数限制。";
+"settings_notification_behavior_hint" = "声音和振动控制应用打开时的提醒。后台通知的声音和触感由 iOS 设置控制。开启免打扰或关闭通知也会关闭服务端推送提醒。";
+"profile_content_rejected" = "内容未通过审核，请修改后重试。";
+"chat_audio_play" = "播放语音消息";
+
+"chat_audio_pause" = "停止语音消息";
+
+"chat_camera_unavailable" = "当前设备无法使用相机";
+
+"pinned_title" = "标记";
+
+"common_refresh" = "刷新";
+
+"chat_selection_title" = "已选择 %d 条";
+
+"forward_recent_chats" = "最近会话";
+
+"chat_selection_no_eligible" = "没有可用于此操作的消息";
+
+"chat_selection_limit" = "最多选择 %d 条消息";
+
+"chat_selection_delete_confirm" = "删除选中的 %d 条消息？";
+
+"chat_selection_filtered" = "已取消选择无法转发的消息，请重新确认选择。";
+
+"search_history" = "搜索记录";
+
+"chat_pinned_by" = "%1$@ 已标记";
+
+// Conversation previews and profile confirmation
+"msg_voice_call" = "[语音通话]";
+"msg_video_call" = "[视频通话]";
+"msg_chat_history" = "[聊天记录]";
+"msg_unknown" = "[未知消息]";
+"friend_block_confirm_name" = "拉黑 %@？";
+"friend_unblock_confirm_name" = "解除拉黑 %@？";
+"friend_delete_confirm_name" = "删除 %@？";
+
+// Shared selection and group discovery.
+"picker_selected_title" = "已选 %d";
+"team_search_group" = "搜索群组";
+"team_join_request" = "申请加入群组";
+"team_join_request_short" = "申请";
+"team_role_owner_badge" = "群主";
+
+"chat_background_preview_title" = "聊天背景";
+"contact_search_people" = "搜索用户";
+"contact_search_id_format" = "ID：%@";
+"friend_basic_information" = "基本信息";
+"friend_more_actions" = "更多操作";
+"friend_pinned_messages" = "标记消息";
+"global_search_friends_title" = "好友";
+"global_search_discussions_title" = "讨论组";
+"global_search_advanced_groups_title" = "高级群";
+"blacklist_add_failed_format" = "%d 位联系人添加失败";
+
+"contacts_new_contacts" = "新联系人";
+
+"file_preview_failed" = "无法打开文件";
+"file_preview_failed_hint" = "文件已不可用，请关闭此页面后重新下载。";
+
+"team_add_member_count" = "添加成员 %d";
+
+"picker_selected_member_count" = "选择成员 %d";
+
+"create_group_chat" = "创建群聊";
+
+"group_name_optional" = "群名称（可选）";
+
+"conversation_delete_title" = "删除会话";
+
+"conversation_delete_confirmation" = "确定要删除与%@的会话吗？";
+
+"chat_group_conversation" = "群聊的聊天记录";
+
+
+// Invalid group membership
+"common_tip" = "提示";
+"team_invalid_kicked" = "您已被移除群聊";
+"team_invalid_dismissed" = "当前群聊已解散";
+"team_invalid_left" = "您已退出群聊";
+"team_invalid_unavailable" = "群组不存在";
+
+// Native album selection
+"chat_media_selection_limit" = "每次最多选择 %d 项。";
+"chat_media_video_duration_limit" = "视频时长不能超过 %d 秒。";
+"chat_media_file_size_limit" = "每个附件不能超过 %d MB。";
+"chat_media_prepare_failed" = "无法准备所选媒体，请重试。";
+"chat_media_preparing" = "正在准备媒体…";
+
+
+/* Accepted flow decisions */
+"status_sent" = "已发送";
+"verification_request_received" = "收到好友申请";
+"verification_request_sent" = "已发送好友申请";
+"verification_group_application" = "入群申请";
+"verification_group_invitation" = "群邀请";
+"team_type_unsupported" = "当前版本不支持此群类型。";
+"collection_content_unavailable" = "该收藏内容暂时不可用。";
+"avatar_original_unavailable" = "无法获取原始图片，请选择其他图片。";
+"read_detail_empty_message" = "暂无已读回执信息。";
+"read_status" = "已读状态";
+"read_detail_unread_empty_message" = "暂无未读成员。";
+"read_detail_read_empty_message" = "暂无已读成员。";
+"notice_you" = "你";
+"chat_time_hm" = "HH:mm";
+"chat_time_mdhm" = "MM月dd日 HH:mm";
+"chat_time_ymdhm" = "yyyy年MM月dd日 HH:mm";
+
+"reaction_read_only" = "当前版本仅支持查看此表情评论。";
+
+"reaction_unknown" = "未知表情评论";
+
+"team_remove_member_confirm_named" = "移除 %@";
+"team_remove_admin_confirm" = "确定移除 %@ 的管理员权限？";
+
+"chat_search_messages" = "消息";
+
+"chat_search_documents" = "云文档";
+
+"chat_search_photos_videos" = "图片/视频";
+
+"chat_search_links" = "链接";
+
+"chat_search_files" = "文件";
+
+"chat_find_in_chat" = "在聊天中查找";

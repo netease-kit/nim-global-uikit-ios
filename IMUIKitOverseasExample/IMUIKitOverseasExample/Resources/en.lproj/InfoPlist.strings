@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Take photos to send in chat";
+"NSMicrophoneUsageDescription" = "Record voice messages";
+"NSPhotoLibraryUsageDescription" = "Select photos to send in chat";
+"NSPhotoLibraryAddUsageDescription" = "Save photos and videos from chat to your photo library";

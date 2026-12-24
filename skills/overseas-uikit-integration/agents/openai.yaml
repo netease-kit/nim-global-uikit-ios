@@ -1,0 +1,6 @@
+interface:
+  display_name: "Overseas UIKit Integration"
+  short_description: "Integrate CommsEase Overseas UIKit with source-backed steps"
+  default_prompt: "Use $overseas-uikit-integration to integrate or troubleshoot the CommsEase Overseas UIKit components."
+policy:
+  allow_implicit_invocation: true

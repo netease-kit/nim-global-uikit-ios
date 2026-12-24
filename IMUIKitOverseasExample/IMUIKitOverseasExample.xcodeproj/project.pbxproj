@@ -1,0 +1,581 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00D181CAEBEC33F8FD3173FF /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58035C4A364C8E11128B362B /* LoginViewModel.swift */; };
+		1122AABBCCDDEEFF00112233 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 445566778899AABBCCDDEEFF /* PrivacyInfo.xcprivacy */; };
+		154FDCE02769D97AAB2611B5 /* AppIcon.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DB37B1AAC5E21D58B481141E /* AppIcon.xcassets */; };
+		1E250E365889C43614993900 /* team-preset-2.png in Resources */ = {isa = PBXBuildFile; fileRef = E9A063E47D43BB14349F2AC7 /* team-preset-2.png */; };
+		2372FFF41C9064C3D167BE81 /* Pods_IMUIKitOverseasExample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CFAED948AB1B0F807C056BBE /* Pods_IMUIKitOverseasExample.framework */; };
+		253955B4328FD8B8A25E6243 /* team-preset-1.png in Resources */ = {isa = PBXBuildFile; fileRef = 3FDF53B9659E3729D18AED48 /* team-preset-1.png */; };
+		3258349BE14405EED8277BA2 /* DemoRouteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32EFD1D953BCDF3C5B43FF3C /* DemoRouteView.swift */; };
+		3360C78B562A421FB58201FD /* team-preset-4.png in Resources */ = {isa = PBXBuildFile; fileRef = A7CE045AC56230C59343306C /* team-preset-4.png */; };
+		50253B9E0FA2EB424F1C92EC /* team-preset-3.png in Resources */ = {isa = PBXBuildFile; fileRef = 3EF299A07A0AE2CBF8CF67C5 /* team-preset-3.png */; };
+		592448F7DBB85D4B7F01C3AE /* AppearanceDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82F7A27AD1A3DD6BCADB637B /* AppearanceDemoView.swift */; };
+		5F6BFFBC9F5BB5D6EEB7B484 /* LoginViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C4202211366D36C698E8BE6 /* LoginViews.swift */; };
+		6A56D202FA0FC2E0B69CF6FF /* PersonalProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EB17DDB91C7F13F47C5EE09 /* PersonalProfileView.swift */; };
+		9607AACD30E2FD9DDA0A254A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D66C5BF11FC324BD46AE89D8 /* Foundation.framework */; };
+		9D10B8AD587AD2C2C7FA1C85 /* PushSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2969A12AD21B25B5F6323CC /* PushSupport.swift */; };
+		9F02495B3479FEADBD703F9F /* IMUIKitOverseasExampleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A93C73A1B3D4B8E9CE32852 /* IMUIKitOverseasExampleApp.swift */; };
+		AD8BC5B6FFC5040FDBE732BC /* YXAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6BB0743F88BE9BBEAD8CAAA /* YXAuthService.swift */; };
+		B4C1087ABFE0930B95CBCD98 /* team-preset-5.png in Resources */ = {isa = PBXBuildFile; fileRef = C07EB8ED39B411DDAD71C659 /* team-preset-5.png */; };
+		B7CA24A25D76A827E0E7A5F0 /* HomeTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ACAAB0AC4BA645D137E7D2D /* HomeTabView.swift */; };
+		C5A6D607B5607CBEB624F755 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0E3B6D7924CB86159677F4 /* RegisterView.swift */; };
+		CBD70AA1905B7E16BCE5D439 /* SettingsPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D9E3EB751C0C82D83BA67E5 /* SettingsPages.swift */; };
+		D8258424A10DE4B9280DAD63 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A645EF500C92916CB402326 /* SettingsView.swift */; };
+		DC0C0392FFA782DD10E72B98 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FD7027BFCDF53B7F7ED5ECE /* AppConfig.swift */; };
+		DD04A18526BF80F3460DE082 /* LanguageDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F7F80638B672FB388F5A686 /* LanguageDemoView.swift */; };
+		F60EB9708D62A8941F6DC4B3 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 388F17B61264F075C196C754 /* SessionStore.swift */; };
+		FEAFBA456D21D67011A331C1 /* CallService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109032B3C606B31787CC65C3 /* CallService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0F7F80638B672FB388F5A686 /* LanguageDemoView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LanguageDemoView.swift; sourceTree = "<group>"; };
+		109032B3C606B31787CC65C3 /* CallService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CallService.swift; sourceTree = "<group>"; };
+		1A93C73A1B3D4B8E9CE32852 /* IMUIKitOverseasExampleApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IMUIKitOverseasExampleApp.swift; sourceTree = "<group>"; };
+		1C4202211366D36C698E8BE6 /* LoginViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LoginViews.swift; path = Login/LoginViews.swift; sourceTree = "<group>"; };
+		1EDAB058461AD60B4ACBD40D /* Pods-IMUIKitOverseasExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IMUIKitOverseasExample.debug.xcconfig"; path = "Target Support Files/Pods-IMUIKitOverseasExample/Pods-IMUIKitOverseasExample.debug.xcconfig"; sourceTree = "<group>"; };
+		32EFD1D953BCDF3C5B43FF3C /* DemoRouteView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DemoRouteView.swift; sourceTree = "<group>"; };
+		388F17B61264F075C196C754 /* SessionStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SessionStore.swift; path = Login/SessionStore.swift; sourceTree = "<group>"; };
+		3EF299A07A0AE2CBF8CF67C5 /* team-preset-3.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "team-preset-3.png"; path = "IMUIKitOverseasExample/Resources/TeamPresets/team-preset-3.png"; sourceTree = "<group>"; };
+		3FDF53B9659E3729D18AED48 /* team-preset-1.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "team-preset-1.png"; path = "IMUIKitOverseasExample/Resources/TeamPresets/team-preset-1.png"; sourceTree = "<group>"; };
+		445566778899AABBCCDDEEFF /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.privacy; path = IMUIKitOverseasExample/Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		4D9E3EB751C0C82D83BA67E5 /* SettingsPages.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SettingsPages.swift; path = Home/SettingsPages.swift; sourceTree = "<group>"; };
+		58035C4A364C8E11128B362B /* LoginViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LoginViewModel.swift; path = Login/LoginViewModel.swift; sourceTree = "<group>"; };
+		63DAF18530A1916946E32F2E /* Pods-IMUIKitOverseasExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IMUIKitOverseasExample.release.xcconfig"; path = "Target Support Files/Pods-IMUIKitOverseasExample/Pods-IMUIKitOverseasExample.release.xcconfig"; sourceTree = "<group>"; };
+		6ACAAB0AC4BA645D137E7D2D /* HomeTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HomeTabView.swift; path = Home/HomeTabView.swift; sourceTree = "<group>"; };
+		82F7A27AD1A3DD6BCADB637B /* AppearanceDemoView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppearanceDemoView.swift; sourceTree = "<group>"; };
+		8A645EF500C92916CB402326 /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = Home/SettingsView.swift; sourceTree = "<group>"; };
+		8EB17DDB91C7F13F47C5EE09 /* PersonalProfileView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PersonalProfileView.swift; path = IMUIKitOverseasExample/Demo/Home/PersonalProfileView.swift; sourceTree = "<group>"; };
+		9AC6B48D9CCF44A8B040D7D7 /* IMUIKitOverseasExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IMUIKitOverseasExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9FD7027BFCDF53B7F7ED5ECE /* AppConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		A7CE045AC56230C59343306C /* team-preset-4.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "team-preset-4.png"; path = "IMUIKitOverseasExample/Resources/TeamPresets/team-preset-4.png"; sourceTree = "<group>"; };
+		C07EB8ED39B411DDAD71C659 /* team-preset-5.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "team-preset-5.png"; path = "IMUIKitOverseasExample/Resources/TeamPresets/team-preset-5.png"; sourceTree = "<group>"; };
+		CFAED948AB1B0F807C056BBE /* Pods_IMUIKitOverseasExample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_IMUIKitOverseasExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D66C5BF11FC324BD46AE89D8 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		DB37B1AAC5E21D58B481141E /* AppIcon.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = AppIcon.xcassets; path = IMUIKitOverseasExample/Resources/AppIcon.xcassets; sourceTree = "<group>"; };
+		E2969A12AD21B25B5F6323CC /* PushSupport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PushSupport.swift; sourceTree = "<group>"; };
+		E6BB0743F88BE9BBEAD8CAAA /* YXAuthService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YXAuthService.swift; path = Login/YXAuthService.swift; sourceTree = "<group>"; };
+		E9A063E47D43BB14349F2AC7 /* team-preset-2.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "team-preset-2.png"; path = "IMUIKitOverseasExample/Resources/TeamPresets/team-preset-2.png"; sourceTree = "<group>"; };
+		FE0E3B6D7924CB86159677F4 /* RegisterView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RegisterView.swift; path = Login/RegisterView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6156FE5094B289EF6A857161 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9607AACD30E2FD9DDA0A254A /* Foundation.framework in Frameworks */,
+				2372FFF41C9064C3D167BE81 /* Pods_IMUIKitOverseasExample.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		12E28A6DB09892F55D71F00A /* Flow changes */ = {
+			isa = PBXGroup;
+			children = (
+				8EB17DDB91C7F13F47C5EE09 /* PersonalProfileView.swift */,
+			);
+			name = "Flow changes";
+			sourceTree = "<group>";
+		};
+		26A0EE9EAF16E3A5802D0FB6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9AC6B48D9CCF44A8B040D7D7 /* IMUIKitOverseasExample.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		32B013F640B92E0E65F51934 /* IMUIKitOverseasExample */ = {
+			isa = PBXGroup;
+			children = (
+				A36B376534BD658A676B7815 /* App */,
+				B56862A597B2A6AB7BD4ACDE /* Demo */,
+			);
+			path = IMUIKitOverseasExample;
+			sourceTree = "<group>";
+		};
+		688CA467785B8932AA632FD7 = {
+			isa = PBXGroup;
+			children = (
+				26A0EE9EAF16E3A5802D0FB6 /* Products */,
+				D686D7D4F3205692F06E8D28 /* Frameworks */,
+				32B013F640B92E0E65F51934 /* IMUIKitOverseasExample */,
+				70FBA2CA30608BC0BCCE65D6 /* Pods */,
+				D22815898A2097C7B73714D0 /* Resources */,
+				12E28A6DB09892F55D71F00A /* Flow changes */,
+			);
+			sourceTree = "<group>";
+		};
+		70FBA2CA30608BC0BCCE65D6 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				63DAF18530A1916946E32F2E /* Pods-IMUIKitOverseasExample.release.xcconfig */,
+				1EDAB058461AD60B4ACBD40D /* Pods-IMUIKitOverseasExample.debug.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		A36B376534BD658A676B7815 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1A93C73A1B3D4B8E9CE32852 /* IMUIKitOverseasExampleApp.swift */,
+				9FD7027BFCDF53B7F7ED5ECE /* AppConfig.swift */,
+				E2969A12AD21B25B5F6323CC /* PushSupport.swift */,
+				109032B3C606B31787CC65C3 /* CallService.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B56862A597B2A6AB7BD4ACDE /* Demo */ = {
+			isa = PBXGroup;
+			children = (
+				82F7A27AD1A3DD6BCADB637B /* AppearanceDemoView.swift */,
+				32EFD1D953BCDF3C5B43FF3C /* DemoRouteView.swift */,
+				0F7F80638B672FB388F5A686 /* LanguageDemoView.swift */,
+				6ACAAB0AC4BA645D137E7D2D /* HomeTabView.swift */,
+				8A645EF500C92916CB402326 /* SettingsView.swift */,
+				58035C4A364C8E11128B362B /* LoginViewModel.swift */,
+				1C4202211366D36C698E8BE6 /* LoginViews.swift */,
+				E6BB0743F88BE9BBEAD8CAAA /* YXAuthService.swift */,
+				4D9E3EB751C0C82D83BA67E5 /* SettingsPages.swift */,
+				FE0E3B6D7924CB86159677F4 /* RegisterView.swift */,
+				388F17B61264F075C196C754 /* SessionStore.swift */,
+			);
+			path = Demo;
+			sourceTree = "<group>";
+		};
+		D22815898A2097C7B73714D0 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3FDF53B9659E3729D18AED48 /* team-preset-1.png */,
+				E9A063E47D43BB14349F2AC7 /* team-preset-2.png */,
+				3EF299A07A0AE2CBF8CF67C5 /* team-preset-3.png */,
+				A7CE045AC56230C59343306C /* team-preset-4.png */,
+				C07EB8ED39B411DDAD71C659 /* team-preset-5.png */,
+				DB37B1AAC5E21D58B481141E /* AppIcon.xcassets */,
+				445566778899AABBCCDDEEFF /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		D686D7D4F3205692F06E8D28 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F31D3E76AB0D61073F82EE0C /* iOS */,
+				CFAED948AB1B0F807C056BBE /* Pods_IMUIKitOverseasExample.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F31D3E76AB0D61073F82EE0C /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				D66C5BF11FC324BD46AE89D8 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4171295EC6235D2FAD249B0F /* IMUIKitOverseasExample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 36FB61C5D86B9341C00F9BB4 /* Build configuration list for PBXNativeTarget "IMUIKitOverseasExample" */;
+			buildPhases = (
+				58DABB3DC8DDA58651225DB8 /* [CP] Check Pods Manifest.lock */,
+				2301FEF313C6CE276432F08C /* Sources */,
+				6156FE5094B289EF6A857161 /* Frameworks */,
+				738F4B7C5234A20B5D62E432 /* Resources */,
+				D020B1414401AC34F1C95E16 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IMUIKitOverseasExample;
+			productName = IMUIKitOverseasExample;
+			productReference = 9AC6B48D9CCF44A8B040D7D7 /* IMUIKitOverseasExample.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		929D843C70F5F986C64DBF15 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1A40F1F8A5F4D88FBA2D0043 = {
+						DevelopmentTeam = 7C9A6NRV5L;
+						ProvisioningStyle = Automatic;
+					};
+					3E839563A99D9B7F216C485B = {
+						DevelopmentTeam = 7C9A6NRV5L;
+						ProvisioningStyle = Automatic;
+					};
+					4171295EC6235D2FAD249B0F = {
+						DevelopmentTeam = 7C9A6NRV5L;
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = {
+							com.apple.Push = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 0F57C71300FEBDE6BC9C28F2 /* Build configuration list for PBXProject "IMUIKitOverseasExample" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 688CA467785B8932AA632FD7;
+			productRefGroup = 26A0EE9EAF16E3A5802D0FB6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4171295EC6235D2FAD249B0F /* IMUIKitOverseasExample */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		738F4B7C5234A20B5D62E432 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				253955B4328FD8B8A25E6243 /* team-preset-1.png in Resources */,
+				1E250E365889C43614993900 /* team-preset-2.png in Resources */,
+				50253B9E0FA2EB424F1C92EC /* team-preset-3.png in Resources */,
+				3360C78B562A421FB58201FD /* team-preset-4.png in Resources */,
+				B4C1087ABFE0930B95CBCD98 /* team-preset-5.png in Resources */,
+				154FDCE02769D97AAB2611B5 /* AppIcon.xcassets in Resources */,
+				1122AABBCCDDEEFF00112233 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		58DABB3DC8DDA58651225DB8 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-IMUIKitOverseasExample-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D020B1414401AC34F1C95E16 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-IMUIKitOverseasExample/Pods-IMUIKitOverseasExample-frameworks.sh",
+				"${BUILT_PRODUCTS_DIR}/Masonry/Masonry.framework",
+				"${BUILT_PRODUCTS_DIR}/SDWebImage/SDWebImage.framework",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NEChatCoreKitOS/FCS/NEChatCoreKitOS.framework/NEChatCoreKitOS",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NEChatUIKitOS/FCS/NEChatUIKitOS.framework/NEChatUIKitOS",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NECommonKit/NECommonKit.framework/NECommonKit",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NECommonUIKit/NECommonUIKit.framework/NECommonUIKit",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NEContactUIKitOS/FCS/NEContactUIKitOS.framework/NEContactUIKitOS",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NEConversationUIKitOS/FCS/NEConversationUIKitOS.framework/NEConversationUIKitOS",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NECoreKit/NECoreKit.framework/NECoreKit",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NERtcCallKit/FCS_Special/NERtcCallKit.framework/NERtcCallKit",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NERtcCallUIKit/FCS_Special/NERtcCallUIKit.framework/NERtcCallUIKit",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NERtcSDK/Nenn/NERtcnn.framework/NERtcnn",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NERtcSDK/RtcBasic/NERtcSDK.framework/NERtcSDK",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NERtcSDK/Segment/NERtcPersonSegment.framework/NERtcPersonSegment",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NEXKitBase/NEXKitBase.framework/NEXKitBase",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NEXKitBase/NEXKitBaseLib.framework/NEXKitBaseLib",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NIMSDK_LITE/FCS/NIMSDK.framework/NIMSDK",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NIMSDK_LITE/FCS/NIMSocketRocket.framework/NIMSocketRocket",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NIMSDK_LITE/FCS/NIMQuic.framework/NIMQuic",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NIMSDK_LITE/FCS/NIMHA.framework/NIMHA",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NIMSDK_LITE/FCS/NIMAWSCore.framework/NIMAWSCore",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NIMSDK_LITE/FCS/NIMAWSS3.framework/NIMAWSS3",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/NIMSDK_LITE/FTS/NIMDBEx.framework/NIMDBEx",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/YXAlog/YXAlog_iOS.framework/YXAlog_iOS",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/YXArtemis_XCFramework/YXArtemis.framework/YXArtemis",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Masonry.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/SDWebImage.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NEChatCoreKitOS.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NEChatUIKitOS.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NECommonKit.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NECommonUIKit.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NEContactUIKitOS.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NEConversationUIKitOS.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NECoreKit.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NERtcCallKit.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NERtcCallUIKit.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NERtcnn.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NERtcSDK.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NERtcPersonSegment.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NEXKitBase.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NEXKitBaseLib.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NIMSDK.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NIMSocketRocket.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NIMQuic.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NIMHA.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NIMAWSCore.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NIMAWSS3.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/NIMDBEx.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/YXAlog_iOS.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/YXArtemis.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-IMUIKitOverseasExample/Pods-IMUIKitOverseasExample-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2301FEF313C6CE276432F08C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F02495B3479FEADBD703F9F /* IMUIKitOverseasExampleApp.swift in Sources */,
+				592448F7DBB85D4B7F01C3AE /* AppearanceDemoView.swift in Sources */,
+				3258349BE14405EED8277BA2 /* DemoRouteView.swift in Sources */,
+				DD04A18526BF80F3460DE082 /* LanguageDemoView.swift in Sources */,
+				B7CA24A25D76A827E0E7A5F0 /* HomeTabView.swift in Sources */,
+				D8258424A10DE4B9280DAD63 /* SettingsView.swift in Sources */,
+				00D181CAEBEC33F8FD3173FF /* LoginViewModel.swift in Sources */,
+				5F6BFFBC9F5BB5D6EEB7B484 /* LoginViews.swift in Sources */,
+				AD8BC5B6FFC5040FDBE732BC /* YXAuthService.swift in Sources */,
+				CBD70AA1905B7E16BCE5D439 /* SettingsPages.swift in Sources */,
+				C5A6D607B5607CBEB624F755 /* RegisterView.swift in Sources */,
+				DC0C0392FFA782DD10E72B98 /* AppConfig.swift in Sources */,
+				F60EB9708D62A8941F6DC4B3 /* SessionStore.swift in Sources */,
+				9D10B8AD587AD2C2C7FA1C85 /* PushSupport.swift in Sources */,
+				FEAFBA456D21D67011A331C1 /* CallService.swift in Sources */,
+				6A56D202FA0FC2E0B69CF6FF /* PersonalProfileView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1B6D282547A5D9A1E90F281A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2F1790FB7900F2D5C495624D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8CB02B6C1E92AF51048628EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1EDAB058461AD60B4ACBD40D /* Pods-IMUIKitOverseasExample.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_ENTITLEMENTS = IMUIKitOverseasExample/Resources/IMUIKitOverseasExample.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7C9A6NRV5L;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = IMUIKitOverseasExample/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.netease.yunxin.app.im.uikit.overseas;
+				PRODUCT_NAME = IMUIKitOverseasExample;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F3172E3DC42478847302F365 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 63DAF18530A1916946E32F2E /* Pods-IMUIKitOverseasExample.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_ENTITLEMENTS = IMUIKitOverseasExample/Resources/IMUIKitOverseasExample.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7C9A6NRV5L;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = IMUIKitOverseasExample/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.netease.yunxin.app.im.uikit.overseas;
+				PRODUCT_NAME = IMUIKitOverseasExample;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0F57C71300FEBDE6BC9C28F2 /* Build configuration list for PBXProject "IMUIKitOverseasExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B6D282547A5D9A1E90F281A /* Debug */,
+				2F1790FB7900F2D5C495624D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		36FB61C5D86B9341C00F9BB4 /* Build configuration list for PBXNativeTarget "IMUIKitOverseasExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3172E3DC42478847302F365 /* Release */,
+				8CB02B6C1E92AF51048628EC /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 929D843C70F5F986C64DBF15 /* Project object */;
+}

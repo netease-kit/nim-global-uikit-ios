@@ -1,0 +1,42 @@
+# Keep Demo and Podspec versions in one configuration file.
+require_relative "../PodConfigs/config_podspec.rb"
+
+platform :ios, YXOSConfig.deployment_target
+# Yunxin Specs provides the FCS and RTC special variants; the CDN provides common pods.
+source 'https://github.com/netease-im/Specs.git'
+source 'https://cdn.cocoapods.org/'
+
+target 'IMUIKitOverseasExample' do
+  use_frameworks!
+
+  # The published binary Pods are used by default. Set USE_SOURCE_FILES=true
+  # to build the four Overseas components from this source checkout instead.
+  if YXOSConfig.use_source_files?
+    pod 'NEChatCoreKitOS', :path => '../NEChatCoreKitOS'
+    pod 'NEConversationUIKitOS', :path => '../NEConversationUIKitOS'
+    pod 'NEContactUIKitOS', :path => '../NEContactUIKitOS'
+    pod 'NEChatUIKitOS', :path => '../NEChatUIKitOS'
+  else
+    pod 'NEChatCoreKitOS', YXOSConfig.uikit_version
+    pod 'NEConversationUIKitOS', YXOSConfig.uikit_version
+    pod 'NEContactUIKitOS', YXOSConfig.uikit_version
+    pod 'NEChatUIKitOS', YXOSConfig.uikit_version
+  end
+
+  # CoreKit's default FCS subspec brings NIMSDK_LITE/FCS and FTS transitively.
+  # Keep the call stack on the matching FCS special variants.
+  pod 'NERtcSDK/RtcBasic', YXOSConfig.nertc_version
+  pod 'NERtcSDK/Nenn', YXOSConfig.nertc_version
+  pod 'NERtcSDK/Segment', YXOSConfig.nertc_version
+  pod 'NERtcCallKit/FCS_Special', YXOSConfig.calluikit_version
+  pod 'NERtcCallUIKit/FCS_Special', YXOSConfig.calluikit_version
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'YES'
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = YXOSConfig.deployment_target
+    end
+  end
+end
