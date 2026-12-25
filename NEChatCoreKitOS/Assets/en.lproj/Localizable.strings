@@ -1,0 +1,647 @@
+"skin_default" = "Default";
+"skin_warm_sand" = "Warm Sand";
+"dark_mode" = "Dark Mode";
+"theme" = "Theme";
+"language" = "Language";
+"time_today" = "Today";
+"time_yesterday" = "Yesterday";
+"common_ok" = "OK";
+"common_cancel" = "Cancel";
+"common_save" = "Save";
+"common_delete" = "Delete";
+"dark_overrides_theme" = "Dark mode overrides theme colors";
+"tab_chat" = "Chat";
+"tab_contacts" = "Contacts";
+"tab_settings" = "Setting";
+"conversation_empty_title" = "No messages yet";
+"conversation_empty_message" = "When you start a conversation, it will appear here.";
+"settings_account" = "Account & Security";
+"settings_privacy" = "Privacy & Safety";
+"settings_notifications" = "Notifications";
+"settings_chat" = "Chat Settings";
+"settings_storage" = "Storage";
+"settings_help" = "Help & Support";
+"settings_about" = "About CommsEase";
+"settings_logout" = "Log Out";
+"settings_sign_out" = "Sign out";
+"profile_view" = "View your profile";
+"msg_image" = "[Photo]";
+"msg_voice" = "[Voice]";
+"msg_video" = "[Video]";
+"msg_file" = "[File]";
+"msg_call" = "[Call]";
+"msg_notification" = "[Notification]";
+"msg_tip" = "[Tip]";
+"msg_custom" = "[Custom message]";
+"msg_location" = "[Location]";
+"msg_revoked" = "Message recalled";
+"msg_revoked_self" = "you recalled a message";
+"msg_revoked_other" = "A message was recalled";
+"network_error" = "No Network";
+"contacts_new" = "New Contacts";
+"contacts_groups" = "My Groups";
+"contacts_blacklist" = "Blocked";
+"contacts_create_group" = "New Group";
+"search_message" = "Search Message";
+"conversation_new" = "New";
+"new_chat" = "New Chat";
+"new_group" = "New Group";
+"new_discussion" = "New Discussion";
+"add_contact" = "Add Contact";
+"find_group" = "Find Group";
+"settings_account_sub" = "Phone, email, password";
+"settings_privacy_sub" = "Who can find me, block list";
+"settings_notifications_sub" = "Message alerts, sounds, badge";
+"settings_chat_sub" = "Wallpaper, font, auto-download";
+"settings_storage_sub" = "Cache, media";
+"settings_help_sub" = "FAQ, contact us";
+"settings_about_sub" = "Version 1.0.0-beta";
+"settings_collection" = "Favorite";
+"settings_collection_sub" = "Favorite messages";
+"settings_logout_confirm" = "Are you sure you want to log out?";
+"friend_message" = "Message";
+"friend_video" = "Video";
+"friend_audio" = "Audio";
+"friend_search" = "Search";
+"chat_message_placeholder" = "Message";
+"chat_online" = "online";
+"chat_offline" = "offline";
+"appearance" = "Appearance";
+"friend_info" = "Contact info";
+"friend_remark" = "Set remark";
+"friend_edit_remark" = "Edit Remark";
+"friend_delete" = "Delete Friend";
+"friend_add" = "Add Friend";
+"friend_block_name" = "Block %@";
+"friend_request_sent" = "Friend request sent";
+"friend_request_failed" = "Failed to send request";
+"friend_deleted" = "Friend deleted";
+"friend_blocked" = "Blocked";
+"friend_remark_saved" = "Remark saved";
+"friend_remark_failed" = "Failed to save remark";
+"contact_accept" = "Accept";
+"common_add" = "Add";
+"contact_add_to_blacklist" = "Add to blacklist";
+"common_clear" = "Clear";
+"contact_tab_friends" = "Friends";
+"contact_tab_groups" = "Groups";
+"common_load_more" = "Load more";
+"contact_reject" = "Reject";
+"common_search" = "Search";
+"contact_unblock" = "Unblock";
+"team_add_admins" = "Add Administrator";
+"team_admins" = "Administrator";
+"team_chat_history" = "Chat history";
+"team_choose_photo" = "Choose from photo library";
+"team_dismiss" = "Dismiss group";
+"team_edit_profile" = "Edit profile";
+"team_info" = "Group Info";
+"team_management" = "Group management";
+"team_settings" = "Group Settings";
+"team_announcement" = "Group announcement";
+"team_avatar" = "Group avatar";
+"team_description" = "Group description";
+"team_name" = "Group name";
+"team_edit_name" = "Edit Name";
+"team_edit_description" = "Edit Description";
+"team_edit_nickname" = "Edit Nickname";
+"team_profile" = "Group profile";
+"team_invite" = "Invite members";
+"team_leave" = "Leave group";
+"team_make_admin" = "Make admin";
+"team_members" = "Members";
+"team_my_nickname" = "My nickname in the group";
+"team_pinned" = "Marked messages";
+"team_remove_admin" = "Remove admin";
+"team_remove_member" = "Remove from group";
+"settings_cache" = "Cache";
+"settings_clear_cache" = "Clear cache";
+"account_id" = "Account ID";
+"no_results" = "No results";
+"add_friend_check_id" = "Check the account ID and try again.";
+"verification_title" = "Verification";
+"verification_empty_title" = "No new contacts";
+"verification_empty_message" = "Friend requests will appear here.";
+"group_verification_empty_title" = "No group requests";
+"group_verification_empty_message" = "Group join requests will appear here.";
+"blacklist_empty_title" = "Blacklist is empty";
+"blacklist_empty_message" = "Blocked contacts will appear here.";
+"clear_verification" = "Clear verification messages";
+"clear_verification_hint" = "This only clears the list on this device.";
+"status_pending" = "Pending";
+"status_accepted" = "Accepted";
+"status_rejected" = "Rejected";
+"status_expired" = "Expired";
+"team_members_count" = "%d members";
+"team_mute_all" = "Mute all members";
+"role_admin" = "Admin";
+"role_member" = "Member";
+"role_owner" = "Owner";
+"team_admins_empty" = "Admins will appear here.";
+"team_no_admins" = "No admins";
+"team_no_groups" = "No groups";
+"common_no_permission" = "No permission";
+"common_copied" = "Copied";
+"team_remove_failed" = "Failed to remove member";
+"team_role_failed" = "Failed to update role";
+"team_search_placeholder" = "Group ID or name";
+"team_search_hint" = "Search by group ID or name.";
+"team_search_admins" = "Search admins";
+"team_search_members" = "Search members";
+"team_members_title" = "%d Members";
+"team_admins_title" = "%d Admins";
+"team_id_format" = "Group ID: %@";
+"team_join" = "Join";
+"team_join_invitee_accept" = "Invitee must accept";
+"team_join_need_approval" = "Join needs approval";
+"team_permissions" = "Permissions";
+"team_perm_any_at" = "Anyone can @all";
+"team_perm_any_edit" = "Anyone can edit group info";
+"team_perm_any_invite" = "Anyone can invite";
+"team_perm_any_pin" = "Anyone can mark messages";
+"team_pin_top" = "Pin Chat";
+"team_remove_member_title" = "Remove member";
+"team_remove_member_confirm" = "Remove this member from the group?";
+"team_remove_member_hint" = "This member will become a regular member.";
+"team_leave_hint" = "You will no longer receive messages from this group.";
+"common_remove" = "Remove";
+"team_leave_action" = "Leave";
+"settings_mute_notifications" = "Mute notifications";
+"common_confirm" = "Confirm";
+"common_contacts" = "Contacts";
+"forward_to" = "Forward to";
+"recent" = "Recent";
+"search_contacts_groups" = "Search contacts and groups";
+"find_contacts_hint" = "Find contacts and groups by name or ID.";
+"select_contact" = "Select Contact";
+"common_select" = "Select";
+"select_target" = "Target";
+"selected_count" = "%d selected";
+"try_different_keyword" = "Try a different keyword.";
+"collection_empty_title" = "No favorite messages";
+"collection_empty_message" = "Long-press a message and choose Favorite.";
+"pinned_empty_title" = "No marked messages";
+"pinned_empty_message" = "Long-press a message and choose Mark.";
+"allow_notifications" = "Allow notifications";
+"show_preview" = "Show preview";
+"notify_sound" = "Sound";
+"notify_vibration" = "Vibration";
+"privacy_policy" = "Privacy Policy";
+"terms_of_service" = "Terms of Service";
+"cache_cleared" = "Cache cleared";
+"history_cleared" = "Chat history cleared";
+"cannot_be_undone" = "This cannot be undone.";
+"login_account_signin" = "Account sign in";
+"login_terms" = "By continuing you agree to the Terms of Service and Privacy Policy";
+"login_create_account" = "Create account";
+"login_email_signin" = "Email sign in";
+"login_email" = "Email";
+"login_forgot_password" = "Forgot password?";
+"login_password" = "Password";
+"login_remember_email" = "Remember email";
+"login_tagline" = "Secure messaging for everyone";
+"login_signin" = "Sign in";
+"login_signing_in" = "Signing in…";
+"login_token" = "Token";
+"login_six_code" = "6-digit code";
+"login_account_created" = "Account created. Please sign in.";
+"login_confirm_password" = "Confirm password";
+"login_done" = "Done";
+"login_password_reset" = "Password reset. Please sign in.";
+"login_reset_password" = "Reset password";
+"login_send_code" = "Send code";
+"login_submitting" = "Submitting…";
+"login_verification_code" = "Verification code";
+"login_countdown" = "%ds";
+"team_invite_action" = "Invite";
+"team_add_members" = "Add Members";
+"mark_unread" = "Mark as unread";
+"search_contacts" = "Search Contacts";
+"contacts_group" = "Group";
+"chat_sent_message" = "Sent Message";
+"chat_select_messages" = "Select messages";
+"chat_pinned" = "Marked messages";
+"chat_more_actions" = "More actions";
+"action_reply" = "Reply";
+"action_forward" = "Forward";
+"action_copy" = "Copy";
+"action_delete" = "Delete";
+"action_unsend" = "Unsend";
+"action_resend" = "Resend";
+"action_voice_to_text" = "Voice to text";
+"action_pin" = "Mark";
+"action_unpin" = "Unmark";
+"action_collect" = "Favorite";
+"action_react" = "React";
+"action_translate" = "Translate";
+"action_hide_translation" = "Hide translation";
+"swipe_pin" = "Mark";
+"swipe_unpin" = "Unmark";
+"swipe_mute" = "Mute";
+"swipe_unmute" = "Unmute";
+"friend_shared_content" = "Shared Content";
+"friend_media" = "Media";
+"friend_documents" = "Documents";
+"friend_files" = "Files";
+"friend_links" = "Links";
+"friend_group_common" = "Group in Common";
+"friend_media_summary" = "0 photos · 0 videos";
+"friend_documents_summary" = "0 files";
+"friend_links_summary" = "0 links";
+"friend_customise" = "Customise chat";
+"friend_customise_detail" = "Wallpaper · chat colour";
+"friend_customise_hint" = "Chat customisation is not available yet.";
+"friend_shared_empty" = "No shared content yet.";
+"chat_emoji_all" = "All Emojis";
+"chat_more_shoot" = "Shoot";
+"chat_more_photos" = "Album";
+"chat_more_file" = "File";
+"chat_more_call" = "Call";
+"chat_more_video_call" = "Video Call";
+"chat_more_record" = "Record";
+"chat_recording_hint" = "Recording…";
+"chat_read" = "Read";
+"chat_delivered" = "Delivered";
+"chat_sending" = "Sending";
+"friend_media_summary_format" = "%d photos · %d videos";
+"friend_documents_summary_format" = "%d files";
+"friend_links_summary_format" = "%d links";
+"chat_history" = "Chat history";
+"chat_merged_preview" = "Merged forwarded messages";
+"chat_merged_hint" = "Tap to view";
+"chat_expand_count" = "Expand %d";
+"chat_collapse_images" = "Collapse";
+"chat_view_all" = "View all";
+"read_receipts" = "Read receipts";
+"read_members" = "Read (%d)";
+"unread_members" = "Unread (%d)";
+"team_member_count_one" = "1 member";
+"friend_media_summary_one_video" = "%d photos · 1 video";
+"team_mark" = "Mark";
+
+"team_history" = "History";
+
+"team_notifications" = "Notifications";
+
+"team_pin_chat" = "Pin Chat";
+
+"team_leave_group" = "Leave Group";
+"team_add" = "Add";
+"team_my_setting" = "My Setting";
+
+"team_permission" = "Permission";
+
+"team_invite_permission" = "Invite others";
+"team_edit_permission" = "Edit group info";
+"team_require_consent" = "Require invitee’s consent?";
+
+"team_everyone" = "Everyone";
+
+"team_owner" = "Group owner";
+
+"team_disband_group" = "Disband Group";
+"common_failed" = "Failed";
+"team_group_mute" = "Group mute";
+"team_nick_unsupported" = "Group nickname is only supported in advanced groups";
+"common_done" = "Done";
+"invite_new_members" = "Invite New Members";
+"change_background" = "Change Background";
+"sys_invite" = "%@ invited %@ to the group";
+"sys_kick" = "%@ removed %@";
+"sys_leave" = "%@ left the group";
+"sys_dismiss" = "%@ dissolved the group";
+"sys_update" = "Group info updated";
+"sys_join" = "%@ joined the group";
+"sys_apply" = "%@'s request was approved";
+"sys_transfer" = "%@ transferred ownership to %@";
+"sys_add_manager" = "%@ added as admin";
+"sys_remove_manager" = "%@ removed as admin";
+"sys_invite_accept" = "%@ accepted the invitation";
+"sys_mute" = "%@ was muted";
+"sys_unmute" = "%@ was unmuted";
+"sys_unknown" = "System message";
+"common_copy" = "Copy";
+"settings_dnd" = "Do Not Disturb";
+"settings_dnd_hint" = "While enabled, message pushes are muted. In-app badges are still updated.";
+"settings_open_system_notifications" = "Open System Notification Settings";
+"settings_system_notifications_denied" = "Notifications are disabled in system settings.";
+"settings_clear_history" = "Clear chat history";
+"settings_clear_history_hint" = "Removes local chat history only. Cloud history can be restored after syncing.";
+"settings_account_id" = "Account ID";
+"settings_change_password" = "Change password";
+"settings_change_password_hint" = "A verification code will be sent to your registered email.";
+"settings_read_receipts" = "Read receipts";
+"settings_online_status" = "Show online status";
+"settings_privacy_hint" = "When read receipts are off, read status is not sent to others.";
+"settings_auto_translate" = "Auto translate";
+"settings_translation_target" = "Translation language";
+"settings_translation_hint" = "Translation is provided by NIM text translation.";
+"settings_font_size" = "Font size";
+"settings_auto_download" = "Auto-download media";
+"settings_chat_background" = "Chat background";
+"settings_reset_chat_background" = "Reset chat background";
+"settings_chat_background_hint" = "Applies to chats without a custom background.";
+"settings_help_faq" = "FAQ";
+"settings_help_faq_account" = "Account";
+"settings_help_faq_message" = "Messages";
+"settings_help_faq_team" = "Groups";
+"settings_help_contact" = "Contact us";
+"settings_help_docs" = "Developer documentation";
+"settings_help_email" = "Email support";
+"settings_help_faq_account_q1" = "How do I sign in?";
+"settings_help_faq_account_a1" = "Use email + password, or account ID + IM token on the welcome page.";
+"settings_help_faq_account_q2" = "How do I reset my password?";
+"settings_help_faq_account_a2" = "Open Account & Security > Change password and follow the email verification steps.";
+"settings_help_faq_message_q1" = "Why did a message fail to send?";
+"settings_help_faq_message_a1" = "Check the network, then tap the red exclamation mark to resend.";
+"settings_help_faq_message_q2" = "Where can I find Mark and Favorite?";
+"settings_help_faq_message_a2" = "Open marked messages from the chat menu, or go to Settings > Favorite.";
+"settings_help_faq_team_q1" = "How do I invite members?";
+"settings_help_faq_team_a1" = "Open the group profile, tap Add, and select contacts.";
+"settings_help_faq_team_q2" = "Why can't I edit the group?";
+"settings_help_faq_team_a2" = "Only the owner or admins with permission can edit group info.";
+"chat_translation_prefix" = "Translated:";
+"chat_read_count" = "%d read";
+"chat_more_video" = "Video";
+"chat_more_video_record" = "Record video";
+"profile_account_id" = "Account ID";
+"profile_gender" = "Gender";
+"profile_male" = "Male";
+"profile_female" = "Female";
+"profile_birthday" = "Birthday";
+"profile_mobile" = "Mobile";
+"profile_email" = "Email";
+"profile_signature" = "Signature";
+"friend_block_hint" = "Blocked users cannot send you messages.";
+"friend_delete_hint" = "This removes the friend from your contact list.";
+"friend_shared_empty_hint" = "Items shared in this chat will appear here.";
+"add_friend_not_found" = "No account found for this ID.";
+"add_friend_self" = "This is your own account.";
+"team_disband_hint" = "This will dismiss the group and remove all members. This cannot be undone.";
+"create_group_members_hint" = "%d members will be invited.";
+"chat_typing" = "typing…";
+"chat_selected_count" = "%d selected";
+"chat_merge_forward" = "Merge";
+"chat_mention" = "Mention";
+"chat_downloading" = "Downloading…";
+"chat_forwarded" = "Forwarded";
+"chat_forward_failed" = "Forward failed";
+"chat_pinned_toast" = "Marked";
+"chat_collected" = "Favorited";
+"chat_reacted" = "Reacted";
+"chat_audio_failed" = "Audio download failed";
+"chat_voice_failed" = "Voice to text failed";
+"chat_download_failed" = "Download failed";
+"chat_record_too_short" = "Recording is too short";
+"node_title" = "Server Node";
+"node_auto" = "Automatic";
+"node_cn" = "Mainland China";
+"node_sg" = "Singapore";
+"node_hint" = "The node takes effect after restarting the app.";
+"private_title" = "Private Configuration";
+"private_appkey" = "AppKey";
+"private_baseurl" = "Account service URL";
+"private_hint" = "Leave empty to use the built-in overseas configuration.";
+"restart_required" = "Restart required";
+"restart_required_hint" = "Close and relaunch the app to apply the new configuration.";
+"common_apply" = "Apply";
+"common_reset" = "Reset";
+"push_title" = "Push Configuration";
+"push_status" = "Notification permission";
+"push_enable" = "Enable notifications";
+"push_open_settings" = "Open system settings";
+"push_hint" = "Push delivery also depends on the NIM console certificate configuration.";
+"push_token" = "APNs device token";
+"push_granted" = "Granted";
+"push_denied" = "Denied";
+"push_not_granted" = "Not determined";
+"friend_block" = "Block";
+"team_member_limit" = "Up to %d members";
+"avatar_text_placeholder" = "Enter avatar text";
+"avatar_select_icon" = "Select Icon";
+"team_apply_join" = "Apply to join";
+"team_apply_join_hint" = "You are not a member of this group. Send a join request?";
+"team_apply_sent" = "Join request sent";
+"team_apply_failed" = "Failed to send join request";
+"settings_translation_follow" = "Follow app language";
+"common_close" = "Close";
+"action_forward_translation" = "Forward translation";
+"common_back" = "Back";
+"team_intro_more" = "More";
+"team_intro_less" = "Less";
+"team_unavailable" = "This group is no longer available.";
+
+// Call record states used by this module.
+"chat_call_complete" = "Call ended";
+"chat_call_canceled" = "Canceled";
+"chat_call_rejected" = "Declined";
+"chat_call_timeout" = "No answer";
+"chat_call_busy" = "Busy";
+
+"common_retry" = "Retry";
+
+"chat_send" = "Send";
+
+"chat_input_more" = "More";
+"chat_reply_unavailable" = "Original message unavailable";
+"let_us_chat" = "I've accepted your friend request. Now let's chat";
+"contact_greeting_failed" = "Friend request accepted, but the greeting could not be sent.";
+"team_members_load_failed" = "Unable to load this group’s members. Try again.";
+
+"chat_hold_to_talk" = "Hold to talk";
+
+"chat_release_to_send" = "Release to send · Slide up to cancel";
+
+"chat_release_to_cancel" = "Release to cancel";
+
+"chat_group_muted" = "Muted";
+
+"contacts_empty_title" = "No contacts yet";
+
+"contacts_empty_message" = "Add contacts to start a conversation.";
+
+"recent_forward" = "Recent forwards";
+
+"chat_replying_to" = "Replying to %@";
+"chat_unread" = "Unread";
+
+// Contact settings and conversation shortcuts.
+"friend_unblock_name" = "Unblock %@";
+"friend_unblock_hint" = "This user will be able to send you messages again.";
+"friend_unblocked" = "Unblocked";
+"contacts_verification" = "Verify Messages";
+"join_group" = "Join Group";
+
+"team_created_notice" = "You created this group.";
+"team_invite_partial_failed" = "Group created. Could not invite %d contacts. Try again using Add.";
+"team_create_failed_code" = "Could not create group (error %d). Try again.";
+"team_created_local_notice_failed" = "Group created. Reopen it from Groups if it is not visible yet.";
+
+"you_were_mentioned" = "Mentioned you";
+
+"chat_mention_jump" = "Jump to mention";
+
+"chat_mention_all" = "All";
+
+"chat_mention_all_candidate" = "All Member";
+
+"avatar_take_photo" = "Shoot";
+"avatar_choose_album" = "Album";
+"team_avatar_prepare_failed" = "Could not prepare the group avatar. Choose another photo and try again.";
+"team_avatar_upload_failed" = "Could not upload the group avatar. Your changes are kept. Try again.";
+
+"chat_reedit" = "Edit again";
+
+"chat_reedit_expired" = "This message can no longer be edited.";
+
+"chat_revoke_expired" = "This message can no longer be unsent.";
+
+"chat_revoke_confirm" = "Unsend this message for everyone?";
+"chat_message_delete_confirm" = "Whether to delete this message";
+
+"list_load_failed_message" = "Couldn’t load the list. Please try again.";
+"forward_messages_count" = "%d messages";
+"forward_comment_placeholder" = "Write a message";
+"forward_retry_remaining" = "Couldn’t send everything. Tap Send to retry.";
+"global_search_discussions" = "Discussion Groups";
+"global_search_advanced_groups" = "Advanced Groups";
+"chat_history_empty" = "No chat history";
+"chat_search_empty" = "Search Messages";
+"ym" = "MMMM yyyy";
+"team_groups_load_failed" = "Could not load groups. Try again.";
+"team_avatar_preview_title" = "Avatar";
+"team_avatar_change" = "Change Avatar";
+"action_reedit" = "Re-edit";
+"personal_profile" = "My profile";
+"profile_nickname" = "Nickname";
+"profile_avatar" = "Avatar";
+"profile_unknown" = "Unknown";
+"profile_not_set" = "Not set";
+"profile_invalid_email" = "Enter a valid email address.";
+"profile_field_limit" = "The value exceeds the character limit.";
+"settings_notification_behavior_hint" = "Sound and vibration control alerts while the app is open. Background notification sounds and haptics follow iOS settings. Do Not Disturb or turning off notifications also mutes server push notifications.";
+"profile_content_rejected" = "This content could not be saved. Please edit it and try again.";
+"chat_audio_play" = "Play voice message";
+
+"chat_audio_pause" = "Stop voice message";
+
+"chat_camera_unavailable" = "Camera is not available on this device.";
+
+"pinned_title" = "Mark";
+
+"common_refresh" = "Refresh";
+
+"chat_selection_title" = "Selected %d";
+
+"forward_recent_chats" = "Recent Chats";
+
+"chat_selection_no_eligible" = "No available messages for this action";
+
+"chat_selection_limit" = "Select no more than %d messages";
+
+"chat_selection_delete_confirm" = "Delete %d selected messages?";
+
+"chat_selection_filtered" = "Unavailable messages were deselected. Please confirm your selection again.";
+
+"search_history" = "Search history";
+
+"chat_pinned_by" = "%1$@ Marked";
+
+// Conversation previews and profile confirmation
+"msg_voice_call" = "[Voice Call]";
+"msg_video_call" = "[Video Call]";
+"msg_chat_history" = "[Chat History]";
+"msg_unknown" = "[Unknown Message]";
+"friend_block_confirm_name" = "Block %@ ?";
+"friend_unblock_confirm_name" = "Unblock %@ ?";
+"friend_delete_confirm_name" = "Delete %@ ?";
+
+// Shared selection and group discovery.
+"picker_selected_title" = "Selected %d";
+"team_search_group" = "Search Group";
+"team_join_request" = "Join Group Request";
+"team_join_request_short" = "Request";
+"team_role_owner_badge" = "Group Owner";
+
+"chat_background_preview_title" = "Background";
+"contact_search_people" = "Search People";
+"contact_search_id_format" = "ID: %@";
+"friend_basic_information" = "Basic Information";
+"friend_more_actions" = "More action";
+"friend_pinned_messages" = "Marked message";
+"global_search_friends_title" = "Friend";
+"global_search_discussions_title" = "Discussion";
+"global_search_advanced_groups_title" = "Advanced Group";
+"blacklist_add_failed_format" = "Failed to add %d contacts";
+
+"contacts_new_contacts" = "New Contacts";
+
+"file_preview_failed" = "Unable to open file";
+"file_preview_failed_hint" = "The file is unavailable. Close this page and download it again.";
+
+"team_add_member_count" = "Add Member %d";
+
+"picker_selected_member_count" = "Selected Member %d";
+
+"create_group_chat" = "Create Group Chat";
+
+"group_name_optional" = "Group Name (Optional)";
+
+"conversation_delete_title" = "Delete Chat";
+
+"conversation_delete_confirmation" = "Are you sure you want to delete the chat with %@?";
+
+"chat_group_conversation" = "Group Chat Conversation";
+
+
+// Invalid group membership
+"common_tip" = "Notice";
+"team_invalid_kicked" = "You have been removed from this group.";
+"team_invalid_dismissed" = "This group has been dissolved.";
+"team_invalid_left" = "You are no longer a member of this group.";
+"team_invalid_unavailable" = "This group is no longer available.";
+
+// Native album selection
+"chat_media_selection_limit" = "Select up to %d items.";
+"chat_media_video_duration_limit" = "Videos must be no longer than %d seconds.";
+"chat_media_file_size_limit" = "Each attachment must be no larger than %d MB.";
+"chat_media_prepare_failed" = "Could not prepare the selected media. Please try again.";
+"chat_media_preparing" = "Preparing media…";
+
+
+/* Accepted flow decisions */
+"status_sent" = "Sent";
+"verification_request_received" = "Friend request received";
+"verification_request_sent" = "Friend request sent";
+"verification_group_application" = "Group join request";
+"verification_group_invitation" = "Group invitation";
+"team_type_unsupported" = "This group type is not supported in this version.";
+"collection_content_unavailable" = "This favorite message is unavailable.";
+"avatar_original_unavailable" = "The original image is unavailable. Please choose another image.";
+"read_detail_empty_message" = "No read receipt information is available.";
+"read_status" = "Read Status";
+"read_detail_unread_empty_message" = "No unread members.";
+"read_detail_read_empty_message" = "No members have read this message.";
+"notice_you" = "you";
+"chat_time_hm" = "HH:mm";
+"chat_time_mdhm" = "MM.dd HH:mm";
+"chat_time_ymdhm" = "yyyy.MM.dd HH:mm";
+
+"reaction_read_only" = "This reaction is read-only in this version.";
+
+"reaction_unknown" = "Unknown reaction";
+
+"team_remove_member_confirm_named" = "Remove %@";
+"team_remove_admin_confirm" = "Remove %@’s admin privileges?";
+
+"chat_search_messages" = "Messages";
+
+"chat_search_documents" = "Documents";
+
+"chat_search_photos_videos" = "Photos/Videos";
+
+"chat_search_links" = "Links";
+
+"chat_search_files" = "Files";
+
+"chat_find_in_chat" = "Find in chat";

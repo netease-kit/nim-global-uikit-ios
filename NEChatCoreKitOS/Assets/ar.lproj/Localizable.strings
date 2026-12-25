@@ -1,0 +1,647 @@
+"skin_default" = "افتراضي";
+"skin_warm_sand" = "رملي دافئ";
+"dark_mode" = "الوضع الداكن";
+"theme" = "المظهر";
+"language" = "اللغة";
+"time_today" = "اليوم";
+"time_yesterday" = "أمس";
+"common_ok" = "حسناً";
+"common_cancel" = "إلغاء";
+"common_save" = "حفظ";
+"common_delete" = "حذف";
+"dark_overrides_theme" = "الوضع الداكن يستبدل ألوان المظهر";
+"tab_chat" = "الدردشة";
+"tab_contacts" = "جهات الاتصال";
+"tab_settings" = "الإعدادات";
+"conversation_empty_title" = "لا توجد رسائل بعد";
+"conversation_empty_message" = "عند بدء محادثة ستظهر هنا.";
+"settings_account" = "الحساب والأمان";
+"settings_privacy" = "الخصوصية";
+"settings_notifications" = "الإشعارات";
+"settings_chat" = "إعدادات الدردشة";
+"settings_storage" = "التخزين";
+"settings_help" = "المساعدة والدعم";
+"settings_about" = "حول CommsEase";
+"settings_logout" = "تسجيل الخروج";
+"settings_sign_out" = "تسجيل الخروج";
+"profile_view" = "عرض ملفك الشخصي";
+"msg_image" = "[صورة]";
+"msg_voice" = "[صوت]";
+"msg_video" = "[فيديو]";
+"msg_file" = "[ملف]";
+"msg_call" = "[مكالمة]";
+"msg_notification" = "[إشعار]";
+"msg_tip" = "[تلميح]";
+"msg_custom" = "[رسالة مخصصة]";
+"msg_location" = "[الموقع]";
+"msg_revoked" = "تم سحب الرسالة";
+"msg_revoked_self" = "لقد سحبت رسالة";
+"msg_revoked_other" = "تم سحب رسالة";
+"network_error" = "لا يوجد اتصال بالشبكة";
+"contacts_new" = "جهات اتصال جديدة";
+"contacts_groups" = "مجموعاتي";
+"contacts_blacklist" = "القائمة السوداء";
+"contacts_create_group" = "مجموعة جديدة";
+"search_message" = "بحث في الرسائل";
+"conversation_new" = "جديد";
+"new_chat" = "محادثة جديدة";
+"new_group" = "مجموعة جديدة";
+"new_discussion" = "نقاش جديد";
+"add_contact" = "إضافة جهة اتصال";
+"find_group" = "العثور على مجموعة";
+"settings_account_sub" = "الهاتف والبريد وكلمة المرور";
+"settings_privacy_sub" = "من يمكنه العثور عليّ، قائمة الحظر";
+"settings_notifications_sub" = "التنبيهات والأصوات والشارة";
+"settings_chat_sub" = "الخلفية والخط والتنزيل التلقائي";
+"settings_storage_sub" = "ذاكرة التخزين والوسائط";
+"settings_help_sub" = "الأسئلة الشائعة، اتصل بنا";
+"settings_about_sub" = "الإصدار 1.0.0-beta";
+"settings_collection" = "مفضلاتي";
+"settings_collection_sub" = "الرسائل المحفوظة";
+"settings_logout_confirm" = "هل تريد تسجيل الخروج؟";
+"friend_message" = "رسالة";
+"friend_video" = "فيديو";
+"friend_audio" = "صوت";
+"friend_search" = "بحث";
+"chat_message_placeholder" = "رسالة";
+"chat_online" = "متصل";
+"chat_offline" = "غير متصل";
+"appearance" = "المظهر";
+"friend_info" = "معلومات جهة الاتصال";
+"friend_remark" = "تعيين اسم مستعار";
+"friend_edit_remark" = "تعديل الاسم المستعار";
+"friend_delete" = "حذف جهة الاتصال";
+"friend_add" = "إضافة جهة اتصال";
+"friend_block_name" = "حظر %@";
+"friend_request_sent" = "تم إرسال طلب الصداقة";
+"friend_request_failed" = "فشل إرسال الطلب";
+"friend_deleted" = "تم حذف جهة الاتصال";
+"friend_blocked" = "تم الحظر";
+"friend_remark_saved" = "تم حفظ الاسم المستعار";
+"friend_remark_failed" = "فشل حفظ الاسم المستعار";
+"contact_accept" = "قبول";
+"common_add" = "إضافة";
+"contact_add_to_blacklist" = "إضافة إلى قائمة الحظر";
+"common_clear" = "مسح";
+"contact_tab_friends" = "الأصدقاء";
+"contact_tab_groups" = "المجموعات";
+"common_load_more" = "تحميل المزيد";
+"contact_reject" = "رفض";
+"common_search" = "بحث";
+"contact_unblock" = "إلغاء الحظر";
+"team_add_admins" = "إضافة مشرف";
+"team_admins" = "المشرف";
+"team_chat_history" = "سجل الدردشة";
+"team_choose_photo" = "الاختيار من المكتبة";
+"team_dismiss" = "حل المجموعة";
+"team_edit_profile" = "تعديل الملف";
+"team_info" = "معلومات المجموعة";
+"team_management" = "إدارة المجموعة";
+"team_settings" = "إعدادات المجموعة";
+"team_announcement" = "إعلان المجموعة";
+"team_avatar" = "صورة المجموعة";
+"team_description" = "وصف المجموعة";
+"team_name" = "اسم المجموعة";
+"team_edit_name" = "تعديل الاسم";
+"team_edit_description" = "تعديل الوصف";
+"team_edit_nickname" = "تعديل اللقب";
+"team_profile" = "ملف المجموعة";
+"team_invite" = "دعوة أعضاء";
+"team_leave" = "مغادرة المجموعة";
+"team_make_admin" = "تعيين مشرف";
+"team_members" = "الأعضاء";
+"team_my_nickname" = "اسمي المستعار";
+"team_pinned" = "الرسائل المميزة";
+"team_remove_admin" = "إزالة مشرف";
+"team_remove_member" = "إزالة من المجموعة";
+"settings_cache" = "ذاكرة التخزين المؤقت";
+"settings_clear_cache" = "مسح الذاكرة";
+"account_id" = "معرف الحساب";
+"no_results" = "لا توجد نتائج";
+"add_friend_check_id" = "تحقق من معرف الحساب وحاول مرة أخرى.";
+"verification_title" = "التحقق";
+"verification_empty_title" = "لا توجد جهات اتصال جديدة";
+"verification_empty_message" = "ستظهر طلبات الصداقة هنا.";
+"group_verification_empty_title" = "لا توجد طلبات مجموعات";
+"group_verification_empty_message" = "ستظهر طلبات الانضمام هنا.";
+"blacklist_empty_title" = "قائمة الحظر فارغة";
+"blacklist_empty_message" = "ستظهر جهات الاتصال المحظورة هنا.";
+"clear_verification" = "مسح رسائل التحقق";
+"clear_verification_hint" = "يمسح القائمة على هذا الجهاز فقط.";
+"status_pending" = "قيد الانتظار";
+"status_accepted" = "مقبول";
+"status_rejected" = "مرفوض";
+"status_expired" = "منتهي";
+"team_members_count" = "%d أعضاء";
+"team_mute_all" = "كتم جميع الأعضاء";
+"role_admin" = "مشرف";
+"role_member" = "عضو";
+"role_owner" = "المالك";
+"team_admins_empty" = "سيظهر المشرفون هنا.";
+"team_no_admins" = "لا يوجد مشرفون";
+"team_no_groups" = "لا توجد مجموعات";
+"common_no_permission" = "لا يوجد إذن";
+"common_copied" = "تم النسخ";
+"team_remove_failed" = "فشل إزالة العضو";
+"team_role_failed" = "فشل تحديث الدور";
+"team_search_placeholder" = "معرف المجموعة أو اسمها";
+"team_search_hint" = "ابحث بمعرف المجموعة أو اسمها.";
+"team_search_admins" = "بحث عن مشرفين";
+"team_search_members" = "بحث عن أعضاء";
+"team_members_title" = "%d أعضاء";
+"team_admins_title" = "%d مشرفين";
+"team_id_format" = "معرف المجموعة: %@";
+"team_join" = "انضمام";
+"team_join_invitee_accept" = "يجب أن يقبل المدعو";
+"team_join_need_approval" = "الانضمام يحتاج موافقة";
+"team_permissions" = "الأذونات";
+"team_perm_any_at" = "يمكن للجميع @الكل";
+"team_perm_any_edit" = "يمكن للجميع تعديل معلومات المجموعة";
+"team_perm_any_invite" = "يمكن للجميع الدعوة";
+"team_perm_any_pin" = "يمكن للجميع تمييز الرسائل";
+"team_pin_top" = "تثبيت المحادثة";
+"team_remove_member_title" = "إزالة عضو";
+"team_remove_member_confirm" = "إزالة هذا العضو من المجموعة؟";
+"team_remove_member_hint" = "سيصبح هذا العضو عضواً عادياً.";
+"team_leave_hint" = "لن تتلقى رسائل من هذه المجموعة.";
+"common_remove" = "إزالة";
+"team_leave_action" = "مغادرة";
+"settings_mute_notifications" = "كتم الإشعارات";
+"common_confirm" = "تأكيد";
+"common_contacts" = "جهات الاتصال";
+"forward_to" = "إعادة توجيه إلى";
+"recent" = "الأحدث";
+"search_contacts_groups" = "بحث في جهات الاتصال والمجموعات";
+"find_contacts_hint" = "ابحث عن جهات الاتصال والمجموعات بالاسم أو المعرف.";
+"select_contact" = "اختيار جهة اتصال";
+"common_select" = "اختيار";
+"select_target" = "الهدف";
+"selected_count" = "%d محدد";
+"try_different_keyword" = "جرّب كلمة مختلفة.";
+"collection_empty_title" = "لا توجد مفضلات";
+"collection_empty_message" = "اضغط مطولاً على رسالة واختر التجميع.";
+"pinned_empty_title" = "لا توجد رسائل مميزة";
+"pinned_empty_message" = "اضغط مطولاً على رسالة واختر تمييز.";
+"allow_notifications" = "السماح بالإشعارات";
+"show_preview" = "إظهار المعاينة";
+"notify_sound" = "الصوت";
+"notify_vibration" = "الاهتزاز";
+"privacy_policy" = "سياسة الخصوصية";
+"terms_of_service" = "شروط الخدمة";
+"cache_cleared" = "تم مسح الذاكرة";
+"history_cleared" = "تم مسح سجل الدردشة";
+"cannot_be_undone" = "لا يمكن التراجع عن هذا الإجراء.";
+"login_account_signin" = "تسجيل الدخول بالحساب";
+"login_terms" = "بالمتابعة فإنك توافق على شروط الخدمة وسياسة الخصوصية";
+"login_create_account" = "إنشاء حساب";
+"login_email_signin" = "تسجيل الدخول بالبريد";
+"login_email" = "البريد الإلكتروني";
+"login_forgot_password" = "نسيت كلمة المرور؟";
+"login_password" = "كلمة المرور";
+"login_remember_email" = "تذكر البريد";
+"login_tagline" = "مراسلة آمنة للجميع";
+"login_signin" = "تسجيل الدخول";
+"login_signing_in" = "جارٍ تسجيل الدخول…";
+"login_token" = "الرمز";
+"login_six_code" = "رمز من 6 أرقام";
+"login_account_created" = "تم إنشاء الحساب. يرجى تسجيل الدخول.";
+"login_confirm_password" = "تأكيد كلمة المرور";
+"login_done" = "تم";
+"login_password_reset" = "تم إعادة تعيين كلمة المرور. يرجى تسجيل الدخول.";
+"login_reset_password" = "إعادة تعيين كلمة المرور";
+"login_send_code" = "إرسال الرمز";
+"login_submitting" = "جارٍ الإرسال…";
+"login_verification_code" = "رمز التحقق";
+"login_countdown" = "%d ث";
+"team_invite_action" = "دعوة";
+"team_add_members" = "إضافة أعضاء";
+"mark_unread" = "تحديد كغير مقروء";
+"search_contacts" = "البحث عن جهات الاتصال";
+"contacts_group" = "مجموعة";
+"chat_sent_message" = "إرسال رسالة";
+"chat_select_messages" = "تحديد الرسائل";
+"chat_pinned" = "الرسائل المميزة";
+"chat_more_actions" = "مزيد من الإجراءات";
+"action_reply" = "رد";
+"action_forward" = "إعادة توجيه";
+"action_copy" = "نسخ";
+"action_delete" = "حذف";
+"action_unsend" = "إلغاء الإرسال";
+"action_resend" = "إعادة إرسال";
+"action_voice_to_text" = "تحويل الصوت إلى نص";
+"action_pin" = "تمييز";
+"action_unpin" = "إلغاء التمييز";
+"action_collect" = "حفظ";
+"action_react" = "تفاعل";
+"action_translate" = "ترجمة";
+"action_hide_translation" = "إخفاء الترجمة";
+"swipe_pin" = "تمييز";
+"swipe_unpin" = "إلغاء التمييز";
+"swipe_mute" = "كتم";
+"swipe_unmute" = "إلغاء الكتم";
+"friend_shared_content" = "المحتوى المشترك";
+"friend_media" = "الوسائط";
+"friend_documents" = "المستندات";
+"friend_files" = "الملفات";
+"friend_links" = "الروابط";
+"friend_group_common" = "مجموعات مشتركة";
+"friend_media_summary" = "0 صور · 0 فيديو";
+"friend_documents_summary" = "0 ملفات";
+"friend_links_summary" = "0 روابط";
+"friend_customise" = "تخصيص المحادثة";
+"friend_customise_detail" = "خلفية · لون";
+"friend_customise_hint" = "التخصيص غير متاح حالياً.";
+"friend_shared_empty" = "لا يوجد محتوى مشترك.";
+"chat_emoji_all" = "كل الرموز";
+"chat_more_shoot" = "تصوير";
+"chat_more_photos" = "الألبوم";
+"chat_more_file" = "ملف";
+"chat_more_call" = "مكالمة";
+"chat_more_video_call" = "مكالمة فيديو";
+"chat_more_record" = "تسجيل";
+"chat_recording_hint" = "جارٍ التسجيل…";
+"chat_read" = "تمت القراءة";
+"chat_delivered" = "تم التسليم";
+"chat_sending" = "جارٍ الإرسال";
+"friend_media_summary_format" = "%d صور · %d فيديو";
+"friend_documents_summary_format" = "%d ملفات";
+"friend_links_summary_format" = "%d روابط";
+"chat_history" = "سجل المحادثة";
+"chat_merged_preview" = "رسائل معاد توجيهها";
+"chat_merged_hint" = "اضغط للعرض";
+"chat_expand_count" = "عرض %d";
+"chat_collapse_images" = "طي";
+"chat_view_all" = "عرض الكل";
+"read_receipts" = "إشعارات القراءة";
+"read_members" = "تمت القراءة (%d)";
+"unread_members" = "غير مقروء (%d)";
+"team_member_count_one" = "عضو واحد";
+"friend_media_summary_one_video" = "%d صور · فيديو واحد";
+"team_mark" = "تمييز";
+
+"team_history" = "السجل";
+
+"team_notifications" = "الإشعارات";
+
+"team_pin_chat" = "تثبيت المحادثة";
+
+"team_leave_group" = "مغادرة المجموعة";
+"team_add" = "إضافة";
+"team_my_setting" = "إعداداتي";
+
+"team_permission" = "الصلاحيات";
+
+"team_invite_permission" = "دعوة الآخرين";
+"team_edit_permission" = "تعديل معلومات المجموعة";
+"team_require_consent" = "هل تتطلب موافقة المدعو؟";
+
+"team_everyone" = "الجميع";
+
+"team_owner" = "مالك المجموعة";
+
+"team_disband_group" = "حل المجموعة";
+"common_failed" = "فشل";
+"team_group_mute" = "كتم المجموعة";
+"team_nick_unsupported" = "اللقب الجماعي مدعوم فقط في المجموعات المتقدمة";
+"common_done" = "تم";
+"invite_new_members" = "دعوة أعضاء جدد";
+"change_background" = "تغيير الخلفية";
+"sys_invite" = "دعا %@ %@ إلى المجموعة";
+"sys_kick" = "أزال %@ %@";
+"sys_leave" = "غادر %@ المجموعة";
+"sys_dismiss" = "حل %@ المجموعة";
+"sys_update" = "تم تحديث معلومات المجموعة";
+"sys_join" = "انضم %@ إلى المجموعة";
+"sys_apply" = "تمت الموافقة على طلب %@";
+"sys_transfer" = "نقل %@ الملكية إلى %@";
+"sys_add_manager" = "تمت إضافة %@ كمسؤول";
+"sys_remove_manager" = "تمت إزالة %@ من المسؤولين";
+"sys_invite_accept" = "قبل %@ الدعوة";
+"sys_mute" = "تم كتم %@";
+"sys_unmute" = "تم إلغاء كتم %@";
+"sys_unknown" = "رسالة نظام";
+"common_copy" = "نسخ";
+"settings_dnd" = "عدم الإزعاج";
+"settings_dnd_hint" = "عند التفعيل يتم كتم إشعارات الدفع، وتبقى شارات التطبيق محدثة.";
+"settings_open_system_notifications" = "فتح إعدادات الإشعارات";
+"settings_system_notifications_denied" = "الإشعارات معطلة في إعدادات النظام.";
+"settings_clear_history" = "مسح سجل الدردشة";
+"settings_clear_history_hint" = "يمسح السجل المحلي فقط، ويمكن استعادة سجل السحابة بعد المزامنة.";
+"settings_account_id" = "معرف الحساب";
+"settings_change_password" = "تغيير كلمة المرور";
+"settings_change_password_hint" = "سيتم إرسال رمز التحقق إلى بريدك المسجل.";
+"settings_read_receipts" = "إشعارات القراءة";
+"settings_online_status" = "إظهار حالة الاتصال";
+"settings_privacy_hint" = "عند إيقاف إشعارات القراءة لن تُرسل حالة القراءة للآخرين.";
+"settings_auto_translate" = "ترجمة تلقائية";
+"settings_translation_target" = "لغة الترجمة";
+"settings_translation_hint" = "الترجمة مقدمة من خدمة NIM.";
+"settings_font_size" = "حجم الخط";
+"settings_auto_download" = "تنزيل الوسائط تلقائيًا";
+"settings_chat_background" = "خلفية الدردشة";
+"settings_reset_chat_background" = "إعادة تعيين الخلفية";
+"settings_chat_background_hint" = "تنطبق على الدردشات التي ليس لها خلفية مخصصة.";
+"settings_help_faq" = "الأسئلة الشائعة";
+"settings_help_faq_account" = "الحساب";
+"settings_help_faq_message" = "الرسائل";
+"settings_help_faq_team" = "المجموعات";
+"settings_help_contact" = "اتصل بنا";
+"settings_help_docs" = "وثائق المطور";
+"settings_help_email" = "الدعم بالبريد";
+"settings_help_faq_account_q1" = "كيف أسجل الدخول؟";
+"settings_help_faq_account_a1" = "استخدم البريد وكلمة المرور، أو معرف الحساب ورمز IM.";
+"settings_help_faq_account_q2" = "كيف أعيد تعيين كلمة المرور؟";
+"settings_help_faq_account_a2" = "الحساب والأمان > تغيير كلمة المرور ثم اتبع التحقق بالبريد.";
+"settings_help_faq_message_q1" = "لماذا فشل إرسال الرسالة؟";
+"settings_help_faq_message_a1" = "تحقق من الشبكة ثم اضغط علامة التعجب الحمراء لإعادة الإرسال.";
+"settings_help_faq_message_q2" = "أين الرسائل المميزة والمحفوظة؟";
+"settings_help_faq_message_a2" = "قائمة الدردشة > المميزة، أو الإعدادات > المجموعة.";
+"settings_help_faq_team_q1" = "كيف أدعو الأعضاء؟";
+"settings_help_faq_team_a1" = "افتح ملف المجموعة واضغط إضافة ثم اختر جهات الاتصال.";
+"settings_help_faq_team_q2" = "لماذا لا أستطيع تعديل المجموعة؟";
+"settings_help_faq_team_a2" = "فقط المالك أو المسؤول المصرح له يمكنه تعديل معلومات المجموعة.";
+"chat_translation_prefix" = "مترجم:";
+"chat_read_count" = "قرأ %d";
+"chat_more_video" = "فيديو";
+"chat_more_video_record" = "تسجيل فيديو";
+"profile_account_id" = "معرف الحساب";
+"profile_gender" = "الجنس";
+"profile_male" = "ذكر";
+"profile_female" = "أنثى";
+"profile_birthday" = "تاريخ الميلاد";
+"profile_mobile" = "الجوال";
+"profile_email" = "البريد الإلكتروني";
+"profile_signature" = "التوقيع";
+"friend_block_hint" = "لا يمكن للمستخدمين المحظورين إرسال رسائل إليك.";
+"friend_delete_hint" = "سيتم إزالة الصديق من قائمة جهات الاتصال.";
+"friend_shared_empty_hint" = "ستظهر هنا العناصر المشتركة في هذه الدردشة.";
+"add_friend_not_found" = "لم يتم العثور على حساب بهذا المعرف.";
+"add_friend_self" = "هذا حسابك الشخصي.";
+"team_disband_hint" = "سيتم حل المجموعة وإزالة كل الأعضاء، ولا يمكن التراجع.";
+"create_group_members_hint" = "سيتم دعوة %d عضوًا.";
+"chat_typing" = "يكتب…";
+"chat_selected_count" = "تم تحديد %d";
+"chat_merge_forward" = "دمج";
+"chat_mention" = "إشارة";
+"chat_downloading" = "جارٍ التنزيل…";
+"chat_forwarded" = "تم التحويل";
+"chat_forward_failed" = "فشل التحويل";
+"chat_pinned_toast" = "تم التمييز";
+"chat_collected" = "تم الحفظ";
+"chat_reacted" = "تم التفاعل";
+"chat_audio_failed" = "فشل تنزيل الصوت";
+"chat_voice_failed" = "فشل تحويل الصوت إلى نص";
+"chat_download_failed" = "فشل التنزيل";
+"chat_record_too_short" = "التسجيل قصير جدًا";
+"node_title" = "عقدة الخادم";
+"node_auto" = "تلقائي";
+"node_cn" = "الصين القارية";
+"node_sg" = "سنغافورة";
+"node_hint" = "تصبح العقدة سارية بعد إعادة تشغيل التطبيق.";
+"private_title" = "الإعداد الخاص";
+"private_appkey" = "AppKey";
+"private_baseurl" = "عنوان خدمة الحساب";
+"private_hint" = "اتركه فارغًا لاستخدام الإعداد الدولي المدمج.";
+"restart_required" = "يلزم إعادة التشغيل";
+"restart_required_hint" = "أغلق التطبيق وأعد تشغيله لتطبيق الإعداد الجديد.";
+"common_apply" = "تطبيق";
+"common_reset" = "إعادة تعيين";
+"push_title" = "إعداد الدفع";
+"push_status" = "إذن الإشعارات";
+"push_enable" = "تفعيل الإشعارات";
+"push_open_settings" = "فتح إعدادات النظام";
+"push_hint" = "يعتمد التسليم أيضًا على شهادة الدفع في لوحة NIM.";
+"push_token" = "رمز جهاز APNs";
+"push_granted" = "مسموح";
+"push_denied" = "مرفوض";
+"push_not_granted" = "لم يُطلب";
+"friend_block" = "حظر";
+"team_member_limit" = "حتى %d أعضاء";
+"avatar_text_placeholder" = "أدخل نص الصورة الرمزية";
+"avatar_select_icon" = "اختر رمزًا";
+"team_apply_join" = "طلب الانضمام";
+"team_apply_join_hint" = "أنت لست عضوًا في هذه المجموعة. هل تريد إرسال طلب انضمام؟";
+"team_apply_sent" = "تم إرسال طلب الانضمام";
+"team_apply_failed" = "فشل إرسال طلب الانضمام";
+"settings_translation_follow" = "متابعة لغة التطبيق";
+"common_close" = "إغلاق";
+"action_forward_translation" = "تحويل الترجمة";
+"common_back" = "رجوع";
+"team_intro_more" = "المزيد";
+"team_intro_less" = "أقل";
+"team_unavailable" = "هذه المجموعة لم تعد متاحة.";
+
+// Call record states used by this module.
+"chat_call_complete" = "انتهت المكالمة";
+"chat_call_canceled" = "تم الإلغاء";
+"chat_call_rejected" = "تم الرفض";
+"chat_call_timeout" = "لا توجد إجابة";
+"chat_call_busy" = "مشغول";
+
+"common_retry" = "إعادة المحاولة";
+
+"chat_send" = "إرسال";
+
+"chat_input_more" = "المزيد";
+"chat_reply_unavailable" = "الرسالة الأصلية غير متاحة";
+"let_us_chat" = "لقد قبلت طلب الصداقة. لنتحدث الآن.";
+"contact_greeting_failed" = "تم قبول طلب الصداقة، ولكن تعذر إرسال رسالة الترحيب.";
+"team_members_load_failed" = "تعذر تحميل أعضاء المجموعة. حاول مرة أخرى.";
+
+"chat_hold_to_talk" = "اضغط مطولاً للتحدث";
+
+"chat_release_to_send" = "اترك للإرسال · اسحب لأعلى للإلغاء";
+
+"chat_release_to_cancel" = "اترك للإلغاء";
+
+"chat_group_muted" = "تم كتمك";
+
+"contacts_empty_title" = "لا توجد جهات اتصال بعد";
+
+"contacts_empty_message" = "أضف جهات اتصال لبدء محادثة.";
+
+"recent_forward" = "عمليات إعادة التوجيه الأخيرة";
+
+"chat_replying_to" = "الرد على %@";
+"chat_unread" = "غير مقروء";
+
+// Contact settings and conversation shortcuts.
+"friend_unblock_name" = "إلغاء حظر %@";
+"friend_unblock_hint" = "سيتمكن هذا المستخدم من إرسال الرسائل إليك مرة أخرى.";
+"friend_unblocked" = "تم إلغاء الحظر";
+"contacts_verification" = "رسائل التحقق";
+"join_group" = "الانضمام إلى مجموعة";
+
+"team_created_notice" = "لقد أنشأت هذه المجموعة.";
+"team_invite_partial_failed" = "تم إنشاء المجموعة. تعذرت دعوة %d من جهات الاتصال. أعد المحاولة عبر إضافة.";
+"team_create_failed_code" = "تعذر إنشاء المجموعة (الخطأ %d). أعد المحاولة.";
+"team_created_local_notice_failed" = "تم إنشاء المجموعة. افتحها من قائمة المجموعات إن لم تظهر بعد.";
+
+"you_were_mentioned" = "تمت الإشارة إليك";
+
+"chat_mention_jump" = "الانتقال إلى الإشارة";
+
+"chat_mention_all" = "الجميع";
+
+"chat_mention_all_candidate" = "كل الأعضاء";
+
+"avatar_take_photo" = "التقاط صورة";
+"avatar_choose_album" = "الألبوم";
+"team_avatar_prepare_failed" = "تعذر إعداد صورة المجموعة. اختر صورة أخرى وحاول مجددًا.";
+"team_avatar_upload_failed" = "تعذر رفع صورة المجموعة. تم الاحتفاظ بتغييراتك. حاول مجددًا.";
+
+"chat_reedit" = "تحرير مجددًا";
+
+"chat_reedit_expired" = "لم يعد بالإمكان تحرير هذه الرسالة.";
+
+"chat_revoke_expired" = "لم يعد بالإمكان إلغاء إرسال هذه الرسالة.";
+
+"chat_revoke_confirm" = "هل تريد إلغاء إرسال هذه الرسالة للجميع؟";
+"chat_message_delete_confirm" = "هل تريد حذف هذه الرسالة؟";
+
+"list_load_failed_message" = "تعذر تحميل القائمة. يُرجى المحاولة مرة أخرى.";
+"forward_messages_count" = "%d رسائل";
+"forward_comment_placeholder" = "اكتب رسالة";
+"forward_retry_remaining" = "تعذر إرسال بعض المحتوى. اضغط على إرسال للمحاولة مجددًا.";
+"global_search_discussions" = "مجموعات النقاش";
+"global_search_advanced_groups" = "المجموعات المتقدمة";
+"chat_history_empty" = "لا يوجد سجل محادثة";
+"chat_search_empty" = "البحث عن الرسائل";
+"ym" = "yyyy/MM";
+"team_groups_load_failed" = "تعذّر تحميل المجموعات. حاول مرة أخرى.";
+"team_avatar_preview_title" = "الصورة الشخصية";
+"team_avatar_change" = "تغيير الصورة";
+"action_reedit" = "إعادة التحرير";
+"personal_profile" = "ملفي الشخصي";
+"profile_nickname" = "الاسم المستعار";
+"profile_avatar" = "الصورة الشخصية";
+"profile_unknown" = "غير محدد";
+"profile_not_set" = "غير معيّن";
+"profile_invalid_email" = "أدخل عنوان بريد إلكتروني صالحًا.";
+"profile_field_limit" = "تجاوز النص الحد الأقصى لعدد الأحرف.";
+"settings_notification_behavior_hint" = "تتحكم إعدادات الصوت والاهتزاز بالتنبيهات أثناء فتح التطبيق. تتبع أصوات وإشعارات اللمس في الخلفية إعدادات iOS. يؤدي وضع عدم الإزعاج أو إيقاف الإشعارات أيضًا إلى كتم إشعارات الخادم.";
+"profile_content_rejected" = "تعذر حفظ هذا المحتوى. يرجى تعديله والمحاولة مرة أخرى.";
+"chat_audio_play" = "تشغيل الرسالة الصوتية";
+
+"chat_audio_pause" = "إيقاف الرسالة الصوتية";
+
+"chat_camera_unavailable" = "الكاميرا غير متاحة على هذا الجهاز.";
+
+"pinned_title" = "المميزة";
+
+"common_refresh" = "تحديث";
+
+"chat_selection_title" = "تم تحديد %d";
+
+"forward_recent_chats" = "المحادثات الأخيرة";
+
+"chat_selection_no_eligible" = "لا توجد رسائل متاحة لهذا الإجراء";
+
+"chat_selection_limit" = "حدد ما لا يزيد عن %d رسالة";
+
+"chat_selection_delete_confirm" = "هل تريد حذف %d من الرسائل المحددة؟";
+
+"chat_selection_filtered" = "تم إلغاء تحديد الرسائل غير المتاحة. يرجى تأكيد اختيارك مرة أخرى.";
+
+"search_history" = "سجل البحث";
+
+"chat_pinned_by" = "تم التمييز بواسطة %1$@";
+
+// Conversation previews and profile confirmation
+"msg_voice_call" = "[مكالمة صوتية]";
+"msg_video_call" = "[مكالمة فيديو]";
+"msg_chat_history" = "[سجل الدردشة]";
+"msg_unknown" = "[رسالة غير معروفة]";
+"friend_block_confirm_name" = "حظر %@؟";
+"friend_unblock_confirm_name" = "إلغاء حظر %@؟";
+"friend_delete_confirm_name" = "حذف %@؟";
+
+// Shared selection and group discovery.
+"picker_selected_title" = "تم تحديد %d";
+"team_search_group" = "البحث عن مجموعة";
+"team_join_request" = "طلب الانضمام إلى المجموعة";
+"team_join_request_short" = "طلب";
+"team_role_owner_badge" = "مالك المجموعة";
+
+"chat_background_preview_title" = "الخلفية";
+"contact_search_people" = "البحث عن أشخاص";
+"contact_search_id_format" = "المعرّف: %@";
+"friend_basic_information" = "المعلومات الأساسية";
+"friend_more_actions" = "إجراءات أخرى";
+"friend_pinned_messages" = "رسالة مميزة";
+"global_search_friends_title" = "صديق";
+"global_search_discussions_title" = "نقاش";
+"global_search_advanced_groups_title" = "مجموعة متقدمة";
+"blacklist_add_failed_format" = "تعذرت إضافة %d من جهات الاتصال";
+
+"contacts_new_contacts" = "جهات اتصال جديدة";
+
+"file_preview_failed" = "تعذّر فتح الملف";
+"file_preview_failed_hint" = "الملف غير متاح. أغلق هذه الصفحة ونزّله مرة أخرى.";
+
+"team_add_member_count" = "إضافة عضو %d";
+
+"picker_selected_member_count" = "الأعضاء المحددون %d";
+
+"create_group_chat" = "إنشاء محادثة جماعية";
+
+"group_name_optional" = "اسم المجموعة (اختياري)";
+
+"conversation_delete_title" = "حذف المحادثة";
+
+"conversation_delete_confirmation" = "هل تريد بالتأكيد حذف المحادثة مع %@؟";
+
+"chat_group_conversation" = "محادثة جماعية";
+
+
+// Invalid group membership
+"common_tip" = "تنبيه";
+"team_invalid_kicked" = "تمت إزالتك من هذه المجموعة.";
+"team_invalid_dismissed" = "تم حل هذه المجموعة.";
+"team_invalid_left" = "لم تعد عضواً في هذه المجموعة.";
+"team_invalid_unavailable" = "هذه المجموعة لم تعد متاحة.";
+
+// Native album selection
+"chat_media_selection_limit" = "يمكنك تحديد %d عناصر كحد أقصى.";
+"chat_media_video_duration_limit" = "يجب ألا تتجاوز مدة الفيديو %d ثانية.";
+"chat_media_file_size_limit" = "يجب ألا يتجاوز حجم كل مرفق %d ميغابايت.";
+"chat_media_prepare_failed" = "تعذّر تجهيز الوسائط المحددة. يُرجى المحاولة مرة أخرى.";
+"chat_media_preparing" = "جارٍ تجهيز الوسائط…";
+
+
+/* Accepted flow decisions */
+"status_sent" = "تم الإرسال";
+"verification_request_received" = "تم استلام طلب صداقة";
+"verification_request_sent" = "تم إرسال طلب صداقة";
+"verification_group_application" = "طلب انضمام إلى المجموعة";
+"verification_group_invitation" = "دعوة إلى مجموعة";
+"team_type_unsupported" = "هذا النوع من المجموعات غير مدعوم في هذا الإصدار.";
+"collection_content_unavailable" = "هذا المحتوى المحفوظ غير متاح.";
+"avatar_original_unavailable" = "الصورة الأصلية غير متاحة. يُرجى اختيار صورة أخرى.";
+"read_detail_empty_message" = "لا تتوفر معلومات عن إيصالات القراءة.";
+"read_status" = "حالة القراءة";
+"read_detail_unread_empty_message" = "لا يوجد أعضاء لم يقرؤوا الرسالة.";
+"read_detail_read_empty_message" = "لم يقرأ أي عضو هذه الرسالة بعد.";
+"notice_you" = "أنت";
+"chat_time_hm" = "HH:mm";
+"chat_time_mdhm" = "MM.dd HH:mm";
+"chat_time_ymdhm" = "yyyy.MM.dd HH:mm";
+
+"reaction_read_only" = "يمكن عرض هذا التفاعل فقط في هذا الإصدار.";
+
+"reaction_unknown" = "تفاعل غير معروف";
+
+"team_remove_member_confirm_named" = "إزالة %@";
+"team_remove_admin_confirm" = "إزالة صلاحيات المشرف من %@؟";
+
+"chat_search_messages" = "الرسائل";
+
+"chat_search_documents" = "المستندات";
+
+"chat_search_photos_videos" = "الصور/الفيديو";
+
+"chat_search_links" = "الروابط";
+
+"chat_search_files" = "الملفات";
+
+"chat_find_in_chat" = "البحث في الدردشة";

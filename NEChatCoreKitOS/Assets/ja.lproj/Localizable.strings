@@ -1,0 +1,647 @@
+"skin_default" = "デフォルト";
+"skin_warm_sand" = "ウォームサンド";
+"dark_mode" = "ダークモード";
+"theme" = "テーマ";
+"language" = "言語";
+"time_today" = "今日";
+"time_yesterday" = "昨日";
+"common_ok" = "OK";
+"common_cancel" = "キャンセル";
+"common_save" = "保存";
+"common_delete" = "削除";
+"dark_overrides_theme" = "ダークモードはテーマの配色を上書きします";
+"tab_chat" = "チャット";
+"tab_contacts" = "連絡先";
+"tab_settings" = "設定";
+"conversation_empty_title" = "メッセージはまだありません";
+"conversation_empty_message" = "会話を始めるとここに表示されます。";
+"settings_account" = "アカウントとセキュリティ";
+"settings_privacy" = "プライバシー";
+"settings_notifications" = "通知";
+"settings_chat" = "チャット設定";
+"settings_storage" = "ストレージ";
+"settings_help" = "ヘルプとサポート";
+"settings_about" = "CommsEase について";
+"settings_logout" = "ログアウト";
+"settings_sign_out" = "サインアウト";
+"profile_view" = "プロフィールを見る";
+"msg_image" = "[画像]";
+"msg_voice" = "[音声]";
+"msg_video" = "[動画]";
+"msg_file" = "[ファイル]";
+"msg_call" = "[通話]";
+"msg_notification" = "[通知]";
+"msg_tip" = "[ヒント]";
+"msg_custom" = "[カスタムメッセージ]";
+"msg_location" = "[位置情報]";
+"msg_revoked" = "メッセージが撤回されました";
+"msg_revoked_self" = "メッセージを撤回しました";
+"msg_revoked_other" = "メッセージが撤回されました";
+"network_error" = "ネットワークに接続されていません";
+"contacts_new" = "新しい連絡先";
+"contacts_groups" = "マイグループ";
+"contacts_blacklist" = "ブラックリスト";
+"contacts_create_group" = "新しいグループ";
+"search_message" = "メッセージを検索";
+"conversation_new" = "新規";
+"new_chat" = "新しいチャット";
+"new_group" = "新しいグループ";
+"new_discussion" = "新しいディスカッション";
+"add_contact" = "連絡先を追加";
+"find_group" = "グループを探す";
+"settings_account_sub" = "電話、メール、パスワード";
+"settings_privacy_sub" = "見つけられる範囲、ブロックリスト";
+"settings_notifications_sub" = "通知、サウンド、バッジ";
+"settings_chat_sub" = "壁紙、フォント、自動ダウンロード";
+"settings_storage_sub" = "キャッシュ、メディア";
+"settings_help_sub" = "FAQ、お問い合わせ";
+"settings_about_sub" = "バージョン 1.0.0-beta";
+"settings_collection" = "マイコレクション";
+"settings_collection_sub" = "保存したメッセージ";
+"settings_logout_confirm" = "ログアウトしてもよろしいですか？";
+"friend_message" = "メッセージ";
+"friend_video" = "ビデオ";
+"friend_audio" = "音声";
+"friend_search" = "検索";
+"chat_message_placeholder" = "メッセージ";
+"chat_online" = "オンライン";
+"chat_offline" = "オフライン";
+"appearance" = "外観";
+"friend_info" = "連絡先情報";
+"friend_remark" = "ニックネームを設定";
+"friend_edit_remark" = "ニックネームを編集";
+"friend_delete" = "友だちを削除";
+"friend_add" = "友だちを追加";
+"friend_block_name" = "%@ をブロック";
+"friend_request_sent" = "友だち申請を送信しました";
+"friend_request_failed" = "申請の送信に失敗しました";
+"friend_deleted" = "友だちを削除しました";
+"friend_blocked" = "ブロックしました";
+"friend_remark_saved" = "ニックネームを保存しました";
+"friend_remark_failed" = "ニックネームの保存に失敗しました";
+"contact_accept" = "承認";
+"common_add" = "追加";
+"contact_add_to_blacklist" = "ブラックリストに追加";
+"common_clear" = "クリア";
+"contact_tab_friends" = "友だち";
+"contact_tab_groups" = "グループ";
+"common_load_more" = "もっと見る";
+"contact_reject" = "拒否";
+"common_search" = "検索";
+"contact_unblock" = "ブロック解除";
+"team_add_admins" = "管理者を追加";
+"team_admins" = "管理者";
+"team_chat_history" = "チャット履歴";
+"team_choose_photo" = "写真から選択";
+"team_dismiss" = "グループを解散";
+"team_edit_profile" = "プロフィールを編集";
+"team_info" = "グループ情報";
+"team_management" = "グループ管理";
+"team_settings" = "グループ設定";
+"team_announcement" = "グループのお知らせ";
+"team_avatar" = "グループ画像";
+"team_description" = "グループの説明";
+"team_name" = "グループ名";
+"team_edit_name" = "名前を編集";
+"team_edit_description" = "説明を編集";
+"team_edit_nickname" = "ニックネームを編集";
+"team_profile" = "グループプロフィール";
+"team_invite" = "メンバーを招待";
+"team_leave" = "グループを退出";
+"team_make_admin" = "管理者にする";
+"team_members" = "メンバー";
+"team_my_nickname" = "マイニックネーム";
+"team_pinned" = "マークしたメッセージ";
+"team_remove_admin" = "管理者を解除";
+"team_remove_member" = "グループから削除";
+"settings_cache" = "キャッシュ";
+"settings_clear_cache" = "キャッシュを消去";
+"account_id" = "アカウントID";
+"no_results" = "結果なし";
+"add_friend_check_id" = "IDを確認して再試行してください。";
+"verification_title" = "検証";
+"verification_empty_title" = "新しい連絡先はありません";
+"verification_empty_message" = "友だち申請がここに表示されます。";
+"group_verification_empty_title" = "グループ申請はありません";
+"group_verification_empty_message" = "グループ参加申請がここに表示されます。";
+"blacklist_empty_title" = "ブラックリストは空です";
+"blacklist_empty_message" = "ブロックした連絡先がここに表示されます。";
+"clear_verification" = "検証メッセージを消去";
+"clear_verification_hint" = "この端末の一覧のみ消去します。";
+"status_pending" = "保留中";
+"status_accepted" = "承認済み";
+"status_rejected" = "拒否済み";
+"status_expired" = "期限切れ";
+"team_members_count" = "%d 名";
+"team_mute_all" = "全員をミュート";
+"role_admin" = "管理者";
+"role_member" = "メンバー";
+"role_owner" = "オーナー";
+"team_admins_empty" = "管理者がここに表示されます。";
+"team_no_admins" = "管理者なし";
+"team_no_groups" = "グループなし";
+"common_no_permission" = "権限がありません";
+"common_copied" = "コピーしました";
+"team_remove_failed" = "メンバー削除に失敗しました";
+"team_role_failed" = "ロール更新に失敗しました";
+"team_search_placeholder" = "グループIDまたは名前";
+"team_search_hint" = "グループIDまたは名前で検索。";
+"team_search_admins" = "管理者を検索";
+"team_search_members" = "メンバーを検索";
+"team_members_title" = "%d 名";
+"team_admins_title" = "%d 名の管理者";
+"team_id_format" = "グループID：%@";
+"team_join" = "参加";
+"team_join_invitee_accept" = "招待相手の承認が必要";
+"team_join_need_approval" = "参加には承認が必要";
+"team_permissions" = "権限";
+"team_perm_any_at" = "全員が @all 可能";
+"team_perm_any_edit" = "全員がグループ情報を編集可能";
+"team_perm_any_invite" = "全員が招待可能";
+"team_perm_any_pin" = "全員がメッセージをマーク可能";
+"team_pin_top" = "チャットをピン留め";
+"team_remove_member_title" = "メンバーを削除";
+"team_remove_member_confirm" = "このメンバーをグループから削除しますか？";
+"team_remove_member_hint" = "このメンバーは一般メンバーになります。";
+"team_leave_hint" = "このグループのメッセージを受信しなくなります。";
+"common_remove" = "削除";
+"team_leave_action" = "退出";
+"settings_mute_notifications" = "通知をミュート";
+"common_confirm" = "確認";
+"common_contacts" = "連絡先";
+"forward_to" = "転送先";
+"recent" = "最近";
+"search_contacts_groups" = "連絡先とグループを検索";
+"find_contacts_hint" = "名前またはIDで連絡先とグループを検索。";
+"select_contact" = "連絡先を選択";
+"common_select" = "選択";
+"select_target" = "対象";
+"selected_count" = "%d 件選択";
+"try_different_keyword" = "別のキーワードをお試しください。";
+"collection_empty_title" = "コレクションなし";
+"collection_empty_message" = "メッセージを長押しして「収集」を選択。";
+"pinned_empty_title" = "マークしたメッセージはありません";
+"pinned_empty_message" = "メッセージを長押しして「マーク」を選択。";
+"allow_notifications" = "通知を許可";
+"show_preview" = "プレビューを表示";
+"notify_sound" = "サウンド";
+"notify_vibration" = "振動";
+"privacy_policy" = "プライバシーポリシー";
+"terms_of_service" = "利用規約";
+"cache_cleared" = "キャッシュを消去しました";
+"history_cleared" = "チャット履歴を消去しました";
+"cannot_be_undone" = "この操作は元に戻せません。";
+"login_account_signin" = "アカウントでサインイン";
+"login_terms" = "続行すると利用規約とプライバシーポリシーに同意したことになります";
+"login_create_account" = "アカウント作成";
+"login_email_signin" = "メールでサインイン";
+"login_email" = "メール";
+"login_forgot_password" = "パスワードをお忘れですか？";
+"login_password" = "パスワード";
+"login_remember_email" = "メールを保存";
+"login_tagline" = "すべての人に安全なメッセージを";
+"login_signin" = "サインイン";
+"login_signing_in" = "サインイン中…";
+"login_token" = "トークン";
+"login_six_code" = "6桁のコード";
+"login_account_created" = "アカウントを作成しました。サインインしてください。";
+"login_confirm_password" = "パスワード確認";
+"login_done" = "完了";
+"login_password_reset" = "パスワードをリセットしました。サインインしてください。";
+"login_reset_password" = "パスワード再設定";
+"login_send_code" = "コードを送信";
+"login_submitting" = "送信中…";
+"login_verification_code" = "確認コード";
+"login_countdown" = "%d秒";
+"team_invite_action" = "招待";
+"team_add_members" = "メンバーを追加";
+"mark_unread" = "未読にする";
+"search_contacts" = "連絡先を検索";
+"contacts_group" = "グループ";
+"chat_sent_message" = "メッセージを送信";
+"chat_select_messages" = "メッセージを選択";
+"chat_pinned" = "マークしたメッセージ";
+"chat_more_actions" = "その他の操作";
+"action_reply" = "返信";
+"action_forward" = "転送";
+"action_copy" = "コピー";
+"action_delete" = "削除";
+"action_unsend" = "送信取消";
+"action_resend" = "再送信";
+"action_voice_to_text" = "音声を文字に";
+"action_pin" = "マーク";
+"action_unpin" = "マークを解除";
+"action_collect" = "保存";
+"action_react" = "リアクション";
+"action_translate" = "翻訳";
+"action_hide_translation" = "翻訳を隠す";
+"swipe_pin" = "マーク";
+"swipe_unpin" = "マークを解除";
+"swipe_mute" = "ミュート";
+"swipe_unmute" = "ミュート解除";
+"friend_shared_content" = "共有コンテンツ";
+"friend_media" = "メディア";
+"friend_documents" = "ドキュメント";
+"friend_files" = "ファイル";
+"friend_links" = "リンク";
+"friend_group_common" = "共通グループ";
+"friend_media_summary" = "写真 0 · 動画 0";
+"friend_documents_summary" = "ファイル 0";
+"friend_links_summary" = "リンク 0";
+"friend_customise" = "チャットをカスタマイズ";
+"friend_customise_detail" = "壁紙 · 色";
+"friend_customise_hint" = "カスタマイズは未対応です。";
+"friend_shared_empty" = "共有コンテンツはありません。";
+"chat_emoji_all" = "すべての絵文字";
+"chat_more_shoot" = "撮影";
+"chat_more_photos" = "アルバム";
+"chat_more_file" = "ファイル";
+"chat_more_call" = "音声通話";
+"chat_more_video_call" = "ビデオ通話";
+"chat_more_record" = "録音";
+"chat_recording_hint" = "録音中…";
+"chat_read" = "既読";
+"chat_delivered" = "配信済み";
+"chat_sending" = "送信中";
+"friend_media_summary_format" = "写真 %d · 動画 %d";
+"friend_documents_summary_format" = "ファイル %d";
+"friend_links_summary_format" = "リンク %d";
+"chat_history" = "チャット履歴";
+"chat_merged_preview" = "転送されたメッセージ";
+"chat_merged_hint" = "タップして表示";
+"chat_expand_count" = "%d枚を表示";
+"chat_collapse_images" = "閉じる";
+"chat_view_all" = "すべて表示";
+"read_receipts" = "既読状況";
+"read_members" = "既読（%d）";
+"unread_members" = "未読（%d）";
+"team_member_count_one" = "1 メンバー";
+"friend_media_summary_one_video" = "写真 %d · 動画 1";
+"team_mark" = "マーク";
+
+"team_history" = "履歴";
+
+"team_notifications" = "通知";
+
+"team_pin_chat" = "チャットをピン留め";
+
+"team_leave_group" = "グループを退出";
+"team_add" = "追加";
+"team_my_setting" = "マイ設定";
+
+"team_permission" = "権限";
+
+"team_invite_permission" = "メンバーを招待";
+"team_edit_permission" = "グループ情報を編集";
+"team_require_consent" = "招待された人の同意が必要？";
+
+"team_everyone" = "全員";
+
+"team_owner" = "グループ所有者";
+
+"team_disband_group" = "グループを解散";
+"common_failed" = "失敗";
+"team_group_mute" = "グループミュート";
+"team_nick_unsupported" = "グループニックネームは高度なグループのみ対応しています";
+"common_done" = "完了";
+"invite_new_members" = "新しいメンバーを招待";
+"change_background" = "背景を変更";
+"sys_invite" = "%@ が %@ をグループに招待しました";
+"sys_kick" = "%@ が %@ を退出させました";
+"sys_leave" = "%@ がグループを退出しました";
+"sys_dismiss" = "%@ がグループを解散しました";
+"sys_update" = "グループ情報が更新されました";
+"sys_join" = "%@ がグループに参加しました";
+"sys_apply" = "%@ の参加申請が承認されました";
+"sys_transfer" = "%@ が %@ に群主を譲渡しました";
+"sys_add_manager" = "%@ が管理者に追加されました";
+"sys_remove_manager" = "%@ が管理者から外されました";
+"sys_invite_accept" = "%@ が招待を承認しました";
+"sys_mute" = "%@ がミュートされました";
+"sys_unmute" = "%@ のミュートが解除されました";
+"sys_unknown" = "システムメッセージ";
+"common_copy" = "コピー";
+"settings_dnd" = "通知オフ";
+"settings_dnd_hint" = "有効にするとプッシュ通知を停止します。アプリ内バッジは更新されます。";
+"settings_open_system_notifications" = "システム通知設定を開く";
+"settings_system_notifications_denied" = "システム設定で通知が無効になっています。";
+"settings_clear_history" = "チャット履歴を消去";
+"settings_clear_history_hint" = "ローカル履歴のみ消去します。クラウド履歴は同期後に復元できます。";
+"settings_account_id" = "アカウントID";
+"settings_change_password" = "パスワードを変更";
+"settings_change_password_hint" = "登録済みメールに確認コードを送信します。";
+"settings_read_receipts" = "既読通知";
+"settings_online_status" = "オンライン状態を表示";
+"settings_privacy_hint" = "既読通知をオフにすると、既読状態は相手に送信されません。";
+"settings_auto_translate" = "自動翻訳";
+"settings_translation_target" = "翻訳先の言語";
+"settings_translation_hint" = "翻訳は NIM のテキスト翻訳機能を使用します。";
+"settings_font_size" = "文字サイズ";
+"settings_auto_download" = "メディアを自動ダウンロード";
+"settings_chat_background" = "チャット背景";
+"settings_reset_chat_background" = "チャット背景をリセット";
+"settings_chat_background_hint" = "個別背景を設定していないチャットに適用されます。";
+"settings_help_faq" = "よくある質問";
+"settings_help_faq_account" = "アカウント";
+"settings_help_faq_message" = "メッセージ";
+"settings_help_faq_team" = "グループ";
+"settings_help_contact" = "お問い合わせ";
+"settings_help_docs" = "開発者ドキュメント";
+"settings_help_email" = "メールサポート";
+"settings_help_faq_account_q1" = "ログイン方法は？";
+"settings_help_faq_account_a1" = "メール+パスワード、またはアカウントID+IMトークンでログインします。";
+"settings_help_faq_account_q2" = "パスワードをリセットするには？";
+"settings_help_faq_account_a2" = "アカウントとセキュリティ > パスワード変更 からメール認証を進めてください。";
+"settings_help_faq_message_q1" = "メッセージ送信に失敗するのはなぜ？";
+"settings_help_faq_message_a1" = "ネットワークを確認し、赤い感嘆符をタップして再送してください。";
+"settings_help_faq_message_q2" = "マークしたメッセージと保存したメッセージはどこ？";
+"settings_help_faq_message_a2" = "チャットメニューのマーク、または設定 > コレクション。";
+"settings_help_faq_team_q1" = "メンバーを招待するには？";
+"settings_help_faq_team_a1" = "グループプロフィールを開き、追加から連絡先を選択します。";
+"settings_help_faq_team_q2" = "グループを編集できないのはなぜ？";
+"settings_help_faq_team_a2" = "グループオーナーまたは権限のある管理者のみ編集できます。";
+"chat_translation_prefix" = "翻訳:";
+"chat_read_count" = "%d 人が既読";
+"chat_more_video" = "動画";
+"chat_more_video_record" = "動画を撮影";
+"profile_account_id" = "アカウントID";
+"profile_gender" = "性別";
+"profile_male" = "男性";
+"profile_female" = "女性";
+"profile_birthday" = "誕生日";
+"profile_mobile" = "携帯番号";
+"profile_email" = "メール";
+"profile_signature" = "署名";
+"friend_block_hint" = "ブロックしたユーザーはメッセージを送信できません。";
+"friend_delete_hint" = "連絡先リストから削除されます。";
+"friend_shared_empty_hint" = "このチャットで共有された項目がここに表示されます。";
+"add_friend_not_found" = "このIDのアカウントが見つかりません。";
+"add_friend_self" = "これはあなた自身のアカウントです。";
+"team_disband_hint" = "グループを解散すると全メンバーが削除され、元に戻せません。";
+"create_group_members_hint" = "%d 人のメンバーを招待します。";
+"chat_typing" = "入力中…";
+"chat_selected_count" = "%d 件選択";
+"chat_merge_forward" = "結合転送";
+"chat_mention" = "メンション";
+"chat_downloading" = "ダウンロード中…";
+"chat_forwarded" = "転送しました";
+"chat_forward_failed" = "転送に失敗しました";
+"chat_pinned_toast" = "マークしました";
+"chat_collected" = "保存しました";
+"chat_reacted" = "リアクションしました";
+"chat_audio_failed" = "音声のダウンロードに失敗";
+"chat_voice_failed" = "音声認識に失敗";
+"chat_download_failed" = "ダウンロードに失敗";
+"chat_record_too_short" = "録音時間が短すぎます";
+"node_title" = "サーバーノード";
+"node_auto" = "自動";
+"node_cn" = "中国本土";
+"node_sg" = "シンガポール";
+"node_hint" = "ノードはアプリ再起動後に有効になります。";
+"private_title" = "プライベート設定";
+"private_appkey" = "AppKey";
+"private_baseurl" = "アカウントサービスURL";
+"private_hint" = "空欄の場合は組み込みの海外設定を使用します。";
+"restart_required" = "再起動が必要";
+"restart_required_hint" = "設定を反映するにはアプリを再起動してください。";
+"common_apply" = "適用";
+"common_reset" = "リセット";
+"push_title" = "プッシュ設定";
+"push_status" = "通知権限";
+"push_enable" = "通知を有効にする";
+"push_open_settings" = "システム設定を開く";
+"push_hint" = "配信には NIM コンソールの証明書設定も必要です。";
+"push_token" = "APNs デバイストークン";
+"push_granted" = "許可済み";
+"push_denied" = "拒否済み";
+"push_not_granted" = "未要求";
+"friend_block" = "ブロック";
+"team_member_limit" = "最大 %d 人";
+"avatar_text_placeholder" = "アバター文字を入力";
+"avatar_select_icon" = "アイコンを選択";
+"team_apply_join" = "参加を申請";
+"team_apply_join_hint" = "このグループのメンバーではありません。参加申請を送信しますか？";
+"team_apply_sent" = "参加申請を送信しました";
+"team_apply_failed" = "参加申請に失敗しました";
+"settings_translation_follow" = "アプリの言語に従う";
+"common_close" = "閉じる";
+"action_forward_translation" = "翻訳を転送";
+"common_back" = "戻る";
+"team_intro_more" = "もっと見る";
+"team_intro_less" = "閉じる";
+"team_unavailable" = "このグループは利用できなくなりました。";
+
+// Call record states used by this module.
+"chat_call_complete" = "通話終了";
+"chat_call_canceled" = "キャンセル済み";
+"chat_call_rejected" = "拒否されました";
+"chat_call_timeout" = "応答なし";
+"chat_call_busy" = "通話中";
+
+"common_retry" = "再試行";
+
+"chat_send" = "送信";
+
+"chat_input_more" = "その他";
+"chat_reply_unavailable" = "元のメッセージを表示できません";
+"let_us_chat" = "友だち申請を承認しました。チャットを始めましょう。";
+"contact_greeting_failed" = "友だち申請を承認しましたが、あいさつを送信できませんでした。";
+"team_members_load_failed" = "グループメンバーを読み込めません。もう一度お試しください。";
+
+"chat_hold_to_talk" = "長押しして話す";
+
+"chat_release_to_send" = "離して送信・上にスライドしてキャンセル";
+
+"chat_release_to_cancel" = "離してキャンセル";
+
+"chat_group_muted" = "発言禁止";
+
+"contacts_empty_title" = "連絡先はまだありません";
+
+"contacts_empty_message" = "連絡先を追加して会話を始めましょう。";
+
+"recent_forward" = "最近の転送先";
+
+"chat_replying_to" = "%@ に返信";
+"chat_unread" = "未読";
+
+// Contact settings and conversation shortcuts.
+"friend_unblock_name" = "%@ のブロックを解除";
+"friend_unblock_hint" = "このユーザーから再びメッセージを受信できるようになります。";
+"friend_unblocked" = "ブロックを解除しました";
+"contacts_verification" = "承認メッセージ";
+"join_group" = "グループに参加";
+
+"team_created_notice" = "グループを作成しました。";
+"team_invite_partial_failed" = "グループを作成しました。%d 人を招待できませんでした。「追加」から再試行してください。";
+"team_create_failed_code" = "グループを作成できませんでした（エラー %d）。再試行してください。";
+"team_created_local_notice_failed" = "グループを作成しました。表示されない場合はグループ一覧から開き直してください。";
+
+"you_were_mentioned" = "あなたへのメンション";
+
+"chat_mention_jump" = "メンションに移動";
+
+"chat_mention_all" = "全員";
+
+"chat_mention_all_candidate" = "すべてのメンバー";
+
+"avatar_take_photo" = "写真を撮る";
+"avatar_choose_album" = "アルバム";
+"team_avatar_prepare_failed" = "グループ画像を作成できませんでした。別の写真を選んで再試行してください。";
+"team_avatar_upload_failed" = "グループ画像をアップロードできませんでした。設定は保持されています。再試行してください。";
+
+"chat_reedit" = "再編集";
+
+"chat_reedit_expired" = "このメッセージは再編集できません。";
+
+"chat_revoke_expired" = "このメッセージは送信を取り消せません。";
+
+"chat_revoke_confirm" = "このメッセージの送信を取り消しますか？";
+"chat_message_delete_confirm" = "このメッセージを削除しますか？";
+
+"list_load_failed_message" = "一覧を読み込めませんでした。もう一度お試しください。";
+"forward_messages_count" = "%d件のメッセージ";
+"forward_comment_placeholder" = "メッセージを入力";
+"forward_retry_remaining" = "一部を送信できませんでした。「送信」をタップして再試行してください。";
+"global_search_discussions" = "ディスカッショングループ";
+"global_search_advanced_groups" = "詳細グループ";
+"chat_history_empty" = "チャット履歴はありません";
+"chat_search_empty" = "メッセージを検索";
+"ym" = "yyyy年MM月";
+"team_groups_load_failed" = "グループを読み込めませんでした。もう一度お試しください。";
+"team_avatar_preview_title" = "アバター";
+"team_avatar_change" = "アバターを変更";
+"action_reedit" = "再編集";
+"personal_profile" = "プロフィール";
+"profile_nickname" = "ニックネーム";
+"profile_avatar" = "アバター";
+"profile_unknown" = "未設定";
+"profile_not_set" = "未設定";
+"profile_invalid_email" = "有効なメールアドレスを入力してください。";
+"profile_field_limit" = "文字数の上限を超えています。";
+"settings_notification_behavior_hint" = "サウンドとバイブレーションはアプリ使用中の通知に適用されます。バックグラウンド時のサウンドと触覚はiOSの設定に従います。通知オフまたは通知制限中はサーバーのプッシュ通知も停止します。";
+"profile_content_rejected" = "この内容は保存できませんでした。修正してもう一度お試しください。";
+"chat_audio_play" = "音声メッセージを再生";
+
+"chat_audio_pause" = "音声メッセージを停止";
+
+"chat_camera_unavailable" = "このデバイスではカメラを利用できません。";
+
+"pinned_title" = "マーク";
+
+"common_refresh" = "更新";
+
+"chat_selection_title" = "%d 件選択中";
+
+"forward_recent_chats" = "最近のチャット";
+
+"chat_selection_no_eligible" = "この操作に使用できるメッセージがありません";
+
+"chat_selection_limit" = "選択できるメッセージは %d 件までです";
+
+"chat_selection_delete_confirm" = "選択した %d 件のメッセージを削除しますか？";
+
+"chat_selection_filtered" = "転送できないメッセージの選択を解除しました。選択内容をもう一度確認してください。";
+
+"search_history" = "検索履歴";
+
+"chat_pinned_by" = "%1$@ がマーク";
+
+// Conversation previews and profile confirmation
+"msg_voice_call" = "[音声通話]";
+"msg_video_call" = "[ビデオ通話]";
+"msg_chat_history" = "[チャット履歴]";
+"msg_unknown" = "[不明なメッセージ]";
+"friend_block_confirm_name" = "%@ をブロックしますか？";
+"friend_unblock_confirm_name" = "%@ のブロックを解除しますか？";
+"friend_delete_confirm_name" = "%@ を削除しますか？";
+
+// Shared selection and group discovery.
+"picker_selected_title" = "%d 件選択";
+"team_search_group" = "グループを検索";
+"team_join_request" = "グループへの参加を申請";
+"team_join_request_short" = "申請";
+"team_role_owner_badge" = "グループオーナー";
+
+"chat_background_preview_title" = "背景";
+"contact_search_people" = "ユーザーを検索";
+"contact_search_id_format" = "ID: %@";
+"friend_basic_information" = "基本情報";
+"friend_more_actions" = "その他の操作";
+"friend_pinned_messages" = "マークしたメッセージ";
+"global_search_friends_title" = "友だち";
+"global_search_discussions_title" = "ディスカッション";
+"global_search_advanced_groups_title" = "詳細グループ";
+"blacklist_add_failed_format" = "%d 人の連絡先を追加できませんでした";
+
+"contacts_new_contacts" = "新しい連絡先";
+
+"file_preview_failed" = "ファイルを開けません";
+"file_preview_failed_hint" = "ファイルを利用できません。このページを閉じて、もう一度ダウンロードしてください。";
+
+"team_add_member_count" = "メンバーを追加 %d";
+
+"picker_selected_member_count" = "選択したメンバー %d";
+
+"create_group_chat" = "グループチャットを作成";
+
+"group_name_optional" = "グループ名（任意）";
+
+"conversation_delete_title" = "チャットを削除";
+
+"conversation_delete_confirmation" = "%@とのチャットを削除しますか？";
+
+"chat_group_conversation" = "グループチャットの会話";
+
+
+// Invalid group membership
+"common_tip" = "お知らせ";
+"team_invalid_kicked" = "このグループから削除されました。";
+"team_invalid_dismissed" = "このグループは解散されました。";
+"team_invalid_left" = "このグループのメンバーではありません。";
+"team_invalid_unavailable" = "このグループは利用できません。";
+
+// Native album selection
+"chat_media_selection_limit" = "一度に選択できるのは %d 件までです。";
+"chat_media_video_duration_limit" = "動画の長さは %d 秒以内にしてください。";
+"chat_media_file_size_limit" = "各添付ファイルは %d MB 以下にしてください。";
+"chat_media_prepare_failed" = "選択したメディアを準備できませんでした。もう一度お試しください。";
+"chat_media_preparing" = "メディアを準備中…";
+
+
+/* Accepted flow decisions */
+"status_sent" = "送信済み";
+"verification_request_received" = "友だち申請を受信しました";
+"verification_request_sent" = "友だち申請を送信しました";
+"verification_group_application" = "グループ参加申請";
+"verification_group_invitation" = "グループへの招待";
+"team_type_unsupported" = "このバージョンでは、このグループの種類はサポートされていません。";
+"collection_content_unavailable" = "この保存済みコンテンツは利用できません。";
+"avatar_original_unavailable" = "元の画像を取得できません。別の画像を選択してください。";
+"read_detail_empty_message" = "開封確認の情報はありません。";
+"read_status" = "既読状況";
+"read_detail_unread_empty_message" = "未読のメンバーはいません。";
+"read_detail_read_empty_message" = "このメッセージを読んだメンバーはいません。";
+"notice_you" = "あなた";
+"chat_time_hm" = "HH:mm";
+"chat_time_mdhm" = "MM.dd HH:mm";
+"chat_time_ymdhm" = "yyyy.MM.dd HH:mm";
+
+"reaction_read_only" = "このバージョンでは、このリアクションは表示のみです。";
+
+"reaction_unknown" = "不明なリアクション";
+
+"team_remove_member_confirm_named" = "%@を削除";
+"team_remove_admin_confirm" = "%@の管理者権限を削除しますか？";
+
+"chat_search_messages" = "メッセージ";
+
+"chat_search_documents" = "ファイル";
+
+"chat_search_photos_videos" = "写真/動画";
+
+"chat_search_links" = "リンク";
+
+"chat_search_files" = "ファイル";
+
+"chat_find_in_chat" = "チャットで検索";

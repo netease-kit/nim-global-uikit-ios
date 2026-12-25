@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "التقط صوراً لإرسالها في الدردشة";
+"NSMicrophoneUsageDescription" = "سجّل رسائل صوتية";
+"NSPhotoLibraryUsageDescription" = "اختر صوراً لإرسالها في الدردشة";
+"NSPhotoLibraryAddUsageDescription" = "حفظ الصور ومقاطع الفيديو من الدردشة في مكتبة الصور";

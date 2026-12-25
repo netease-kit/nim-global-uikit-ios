@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "拍照并发送到聊天";
+"NSMicrophoneUsageDescription" = "录制语音消息";
+"NSPhotoLibraryUsageDescription" = "选择照片发送到聊天";
+"NSPhotoLibraryAddUsageDescription" = "将聊天中的照片和视频保存到相册";
